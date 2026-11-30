@@ -1,9 +1,9 @@
-// Board configuration — v1.2 Universal Joint PCB
+// Board configuration — v1.3 Universal Joint PCB
 // Module: ESP32-C6 Super Mini (ESP32-C6FH4), socketed -- only the 2x10 header
 //         pins are used (GPIO 0-7, 14-20 plus 5V/GND/3V3); the underside pads
 //         (GPIO12/13 USB, 21/22/23) are NOT used.
 // PCB:    4-layer, one design deployed to all joint nodes, through-hole
-// Source: docs/reference/v1.2_PCB_Design_Reference.md (§3 pin map)
+// Source: docs/reference/v1.3_PCB_Design_Reference.md (§3 pin map)
 
 #pragma once
 #include "node_config.h"
@@ -27,8 +27,8 @@ static constexpr unsigned long NODE_LIVENESS_TIMEOUT_MS = 500; // Base-side only
 // PDN_UART. EN is active low with a 10k pull-up to 3V3 (RDR2), so the driver
 // is disabled until firmware drives it low.
 // MS1/MS2 are driven by the ESP32: both LOW = UART address 0 (and 1/8 microstep
-// without UART); both HIGH = 1/16 microstep without UART. VREF (the module's
-// current-setting pot) is read on an ADC pin through a 10k series resistor (RDR3).
+// without UART); both HIGH = 1/16 microstep without UART. The module's VREF and DIAG
+// pads are not wired to the board (UART sets the current). GPIO2 is unused.
 static constexpr int TMC2209_STEP_PIN    = 0;
 static constexpr int TMC2209_DIR_PIN     = 1;
 static constexpr int TMC2209_UART_TX_PIN = 5;  // MTDI strapping pin: SDIO timing only, no effect here
@@ -36,7 +36,6 @@ static constexpr int TMC2209_UART_RX_PIN = 17; // header pad labelled "RX"
 static constexpr int TMC2209_EN_PIN      = 3;
 static constexpr int TMC2209_MS1_PIN     = 15; // JTAG_SEL strapping pin: ignored with default eFuses
 static constexpr int TMC2209_MS2_PIN     = 16; // UART0 TX (ROM boot log only; Serial is on USB CDC)
-static constexpr int TMC2209_VREF_ADC_PIN = 2; // ADC1_CH2
 
 // AS5600 magnetic encoder module (I2C, fixed address 0x36) -- replaces the
 // MT6835 / AS5048A SPI encoder planned in v1.1. Pull-ups live on the module.

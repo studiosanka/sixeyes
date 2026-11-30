@@ -6,9 +6,9 @@
 // (encoder-vs-command divergence, see docs/reference/CAN_MESSAGE_PROTOCOL.md
 // §4.3a) and reported upstream via ENCODER_TELEMETRY.
 //
-// v1.2 uses an AS5600 module on I2C (fixed address 0x36, 12-bit, 4096 counts
+// v1.3 uses an AS5600 module on I2C (fixed address 0x36, 12-bit, 4096 counts
 // per turn) instead of the MT6835 / AS5048A SPI part planned in v1.1. See
-// docs/reference/v1.2_PCB_Design_Reference.md §6.
+// docs/reference/v1.3_PCB_Design_Reference.md §6.
 
 #pragma once
 #include <cstdint>

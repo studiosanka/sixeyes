@@ -304,7 +304,7 @@ void MotorController::seekStep(uint32_t now_ms, float dt) {
     return;
   }
 
-  // 1. StallGuard, polled over UART (DIAG is not wired on the v1.2 board).
+  // 1. StallGuard, polled over UART (DIAG is not wired on the v1.3 board).
   if (TMC2209Driver::instance().uartAvailable() &&
       static_cast<uint32_t>(now_ms - last_sg_poll_ms_) >= SG_POLL_MS) {
     last_sg_poll_ms_ = now_ms;

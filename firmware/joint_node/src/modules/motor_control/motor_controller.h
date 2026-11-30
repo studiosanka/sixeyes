@@ -34,7 +34,7 @@ public:
   void holdHere();
 
   // === Homing ===
-  // Sensorless homing: StallGuard (UART, polled: DIAG is not wired on v1.2) and
+  // Sensorless homing: StallGuard (UART, polled: DIAG is not wired on v1.3) and
   // an encoder check (the AS5600 stops following the steps). Either one ends the
   // search. Returns false, with the reason logged, if it cannot start: the
   // encoder is faulted, or the safety task will not allow the motor to be enabled.

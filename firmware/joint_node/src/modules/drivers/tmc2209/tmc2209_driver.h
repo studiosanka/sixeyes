@@ -18,22 +18,17 @@ public:
 
   // === Enable ===
   // Drives the active-low EN pin. Safe to call from the safety path. Disabling always works. Enabling is
-  // refused (driver stays off, reason printed) when UART is not answering and the module's VREF pot is
-  // set above TMC2209_VREF_MAX_V, because the pot then sets the motor current.
+  // refused (driver stays off, reason printed) when UART is not answering: the board has no VREF readback,
+  // so without UART the module's pot would set an unknown motor current.
   void setEnabled(uint8_t motor_index, bool enabled);
 
-  // === UART / standalone mode ===
-  // True when the driver answered on UART at init. If false the driver runs STEP/DIR only: the VREF pot sets
-  // the current, MS1/MS2 (driven by this class) set the microstep size, and register access is disabled.
+  // === UART ===
+  // True when the driver answered on UART at init. If false the driver cannot be enabled.
   bool uartAvailable() const { return uart_ok_; }
   // Microsteps: with UART any power of two 1..256 is written to the driver; without UART only 8 or 16 work
   // (MS1/MS2 low / both high). Returns false if the value is not possible in the current mode.
   bool setMicrosteps(uint16_t microsteps);
   uint16_t getMicrosteps() const { return microsteps_; }
-  // VREF pad voltage read on the ADC (average of 32 samples), and what current that setting means.
-  float readVrefVolts();
-  float vrefToAmps(float vref_volts) const { return vref_volts * TMC2209_AMPS_PER_VREF_V; }
-  bool vrefWithinLimit();
 
   // === Configuration ===
   void configureMotor(uint8_t motor_index, uint16_t rms_current_ma = TMC2209_DEFAULT_RUN_MA);

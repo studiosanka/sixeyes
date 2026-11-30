@@ -1,7 +1,7 @@
 // TMC2209 driver config — v1 Universal Joint PCB.
 // Unlike legacy Alpha/Beta (one follower MCU driving 4 steppers), each v1
 // node drives exactly one stepper. tmc2209_driver.{h,cpp} are copied
-// from the archived Beta firmware (branch archive/dev-2026-10), then adapted for v1.2: PDN_UART is a real
+// from the archived Beta firmware (branch archive/dev-2026-10), then adapted for v1.3: PDN_UART is a real
 // single-wire UART here (TX via 1k, RX direct), not a per-driver chip-select.
 
 #pragma once
@@ -28,13 +28,6 @@ static constexpr bool TMC2209_EN_ACTIVE_LOW = true;
 
 static constexpr float TMC2209_FULL_STEPS_PER_REV = 200.0f;
 static constexpr float TMC2209_MICROSTEPS = 16.0f;
-
-// Without UART the module's VREF pot sets the motor current, so the firmware reads VREF on an ADC pin
-// and refuses to enable the driver if it is above this limit. Default 1.4 V is about 1.0 A RMS
-// (Vref = 1.41 x I_rms for the 0.11 ohm sense resistors). Set it to your motor's rating; never above 2.2 V.
-// With UART answering, current is digital and this check is skipped.
-static constexpr float TMC2209_VREF_MAX_V = 1.4f;
-static constexpr float TMC2209_AMPS_PER_VREF_V = 0.71f; // I_rms ~ Vref / 1.41
 
 // Run current (RMS) the driver starts at in UART mode. Deliberately low and safe for a first power-up:
 // raise it in small steps, and never above the motor's rated current (a generic 40 mm NEMA17 is ~1.5 A).
