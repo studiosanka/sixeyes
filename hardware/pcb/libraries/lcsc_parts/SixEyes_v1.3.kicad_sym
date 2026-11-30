@@ -21,7 +21,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+      "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -101,7 +101,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+      "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -181,7 +181,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+      "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -261,7 +261,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_BD8.0-P3.50-D0.6-FD"
+      "SixEyes_v1.3:CAP-TH_BD8.0-P3.50-D0.6-FD"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -377,7 +377,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
+      "SixEyes_v1.3:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -465,7 +465,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
+      "SixEyes_v1.3:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -560,7 +560,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:TO-220AC_L10.0-W4.5-P5.08-T"
+      "SixEyes_v1.3:TO-220AC_L10.0-W4.5-P5.08-T"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -648,7 +648,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:HDR-TH_15P-P2.54-V-F"
+      "SixEyes_v1.3:HDR-TH_15P-P2.54-V-F"
       (id 2)
       (at 0 -25.40 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -812,7 +812,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_L4.0-W2.5-P5.00-D1.0"
+      "SixEyes_v1.3:CAP-TH_L4.0-W2.5-P5.00-D1.0"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -914,7 +914,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_BD5.0-P2.00-D0.8-FD"
+      "SixEyes_v1.3:CAP-TH_BD5.0-P2.00-D0.8-FD"
       (id 2)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1021,7 +1021,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_L7.2-W2.5-P5.00-D0.6"
+      "SixEyes_v1.3:CAP-TH_L7.2-W2.5-P5.00-D0.6"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1123,7 +1123,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_L4.2-W3.8-P5.08-D0.5"
+      "SixEyes_v1.3:CAP-TH_L4.2-W3.8-P5.08-D0.5"
       (id 2)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1225,7 +1225,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:RES-TH_BD2.4-L6.3-P10.30-D0.6"
+      "SixEyes_v1.3:RES-TH_BD2.4-L6.3-P10.30-D0.6"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1305,7 +1305,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CONN-TH_P3.50_KF350-3.5-2P"
+      "SixEyes_v1.3:CONN-TH_P3.50_KF350-3.5-2P"
       (id 2)
       (at 0 -8.89 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1391,7 +1391,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CONN-TH_P5.08_KF128-5.08-2P"
+      "SixEyes_v1.3:CONN-TH_P5.08_KF128-5.08-2P"
       (id 2)
       (at 0 -8.89 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1477,7 +1477,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:TO-220-5L_L10.2-W4.5-P1.71-L"
+      "SixEyes_v1.3:TO-220-5L_L10.2-W4.5-P1.71-L"
       (id 2)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1575,7 +1575,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
+      "SixEyes_v1.3:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
       (id 2)
       (at 0 -11.43 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1697,7 +1697,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:TO-220-3_L10.0-W4.5-P2.54-L"
+      "SixEyes_v1.3:TO-220-3_L10.0-W4.5-P2.54-L"
       (id 2)
       (at 0 -10.16 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1789,7 +1789,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:HDR-TH_40P-P2.54-V-M-1"
+      "SixEyes_v1.3:HDR-TH_40P-P2.54-V-M-1"
       (id 2)
       (at 0 -57.15 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -2110,7 +2110,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+      "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -2190,7 +2190,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CAP-TH_BD12.5-P5.00-D0.6-FD"
+      "SixEyes_v1.3:CAP-TH_BD12.5-P5.00-D0.6-FD"
       (id 2)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -2297,7 +2297,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:IND-SMD_L12.6-W12.5-SRP1265A-220M"
+      "SixEyes_v1.3:IND-SMD_L12.6-W12.5-SRP1265A-220M"
       (id 2)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -2399,7 +2399,7 @@
     )
     (property
       "Footprint"
-      "SixEyes_v1.2:CONN-TH_S4B-XH-A-LF-SN"
+      "SixEyes_v1.3:CONN-TH_S4B-XH-A-LF-SN"
       (id 2)
       (at 0 -11.43 0)
       (effects (font (size 1.27 1.27) ) hide)

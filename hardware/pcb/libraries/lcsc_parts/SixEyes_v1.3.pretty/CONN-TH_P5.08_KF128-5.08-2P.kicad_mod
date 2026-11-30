@@ -31,7 +31,7 @@
 	(fp_poly (pts (xy 2.540000 1.999996) (xy 1.540002 2.999994) (xy 3.539998 2.999994) (xy 2.540000 1.999996)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
 	(fp_poly (pts (xy -3.039999 2.999994) (xy -2.040001 2.999994) (xy -2.040001 4.999990) (xy -3.039999 4.999990) (xy -3.039999 2.999994)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
 	(fp_poly (pts (xy -2.540000 1.999996) (xy -3.539998 2.999994) (xy -1.540002 2.999994) (xy -2.540000 1.999996)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.2.3dshapes/CONN-TH_P5.08_KF128-5.08-2P.wrl"
+	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.3.3dshapes/CONN-TH_P5.08_KF128-5.08-2P.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))

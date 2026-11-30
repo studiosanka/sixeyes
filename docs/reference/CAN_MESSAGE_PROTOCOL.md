@@ -1,6 +1,6 @@
 # CAN Message Protocol — v1 Joint Bus
 
-**Status**: Current — authoritative protocol for v1 Universal Joint PCB hardware ([v1.2_PCB_Design_Reference.md](v1.2_PCB_Design_Reference.md)).
+**Status**: Current — authoritative protocol for v1 Universal Joint PCB hardware ([v1.3_PCB_Design_Reference.md](v1.3_PCB_Design_Reference.md)).
 **Supersedes**: the legacy single-MCU USB-CDC JSON protocol (Alpha/Beta only; kept on the `archive/dev-2026-10` branch).
 **Transport**: TWAI (CAN 2.0A, 11-bit standard ID), 1 Mbps, linear daisy chain Base → Shoulder L → Shoulder R → Elbow, 120 Ω termination at Base and Elbow only.
 

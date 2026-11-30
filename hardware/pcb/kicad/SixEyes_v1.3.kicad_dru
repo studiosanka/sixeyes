@@ -1,6 +1,6 @@
 (version 1)
 
-# SixEyes joint board custom design rules. Net classes live in SixEyes_v1.2.kicad_pro.
+# SixEyes joint board custom design rules. Net classes live in SixEyes_v1.3.kicad_pro.
 # Widths come from IPC-2221 for a 10 C rise on 1 oz outer copper:
 #   1.77 A RMS (TMC2209 motor phase) -> 0.66 mm,  2.5 A (servo) -> 1.06 mm.
 # These rules apply to TRACKS and VIAS only. Zones (copper pours) are not tracks and are not checked here.
@@ -72,10 +72,10 @@
 	(condition "A.hasNetclass('CAN')")
 	(constraint length (max 200mm)))
 
-# Gap max is loose because the pair fans out to pads 2.54 mm apart; the uncoupled-length rule catches long separate runs.
+# Gap max allows the 2.54 mm pad pitch at the DIP-8 transceiver (0.2 mm tracks leave a 2.34 mm gap); the uncoupled-length rule catches long separate runs.
 (rule "CAN pair gap"
 	(condition "A.inDiffPair('/CAN')")
-	(constraint diff_pair_gap (min 0.25mm) (opt 0.3mm) (max 1.7mm)))
+	(constraint diff_pair_gap (min 0.25mm) (opt 0.3mm) (max 2.4mm)))
 
 (rule "CAN pair uncoupled length"
 	(condition "A.inDiffPair('/CAN')")

@@ -21,7 +21,7 @@
 	(fp_line (start 0.00 4.07) (end -0.00 4.07) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -0.00 4.07) (end 0.00 4.07) (layer F.CrtYd) (width 0.05))
 	(fp_poly (pts (xy 2.750007 2.999994) (xy 2.750007 -2.999994) (xy 2.750007 2.999994)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.2.3dshapes/CAP-TH_D8.0-H8.0-P3.50.wrl"
+	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.3.3dshapes/CAP-TH_D8.0-H8.0-P3.50.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))

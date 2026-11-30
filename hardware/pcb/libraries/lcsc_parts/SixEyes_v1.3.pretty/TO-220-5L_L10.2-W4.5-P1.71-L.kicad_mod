@@ -27,7 +27,7 @@
 	(fp_line (start 5.10 -2.66) (end 5.10 1.84) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.10 1.84) (end -5.10 1.84) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -5.10 1.84) (end -5.10 -2.66) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.2.3dshapes/TO-220-5_L10.2-W4.5-H14.9-P1.85.wrl"
+	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.3.3dshapes/TO-220-5_L10.2-W4.5-H14.9-P1.85.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))

@@ -6,7 +6,7 @@ Runs on a COPY of the project, so it never touches your files and works while Ki
 (it checks the last SAVED board, so save first). Exit code 1 if any short or open is found.
 
 Courtyard checks are switched off in the project (tight placement is intentional); every other
-check, and the custom rules in SixEyes_v1.2.kicad_dru, still run.
+check, and the custom rules in SixEyes_v1.3.kicad_dru, still run.
 """
 import json
 import os
@@ -17,7 +17,7 @@ import tempfile
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parent.parent / "pcb" / "kicad"
-NAME = "SixEyes_v1.2"
+NAME = "SixEyes_v1.3"
 CLI_CANDIDATES = [
     shutil.which("kicad-cli"),
     *[str(p) for p in Path(os.environ.get("LOCALAPPDATA", "")).glob("Programs/KiCad/*/bin/kicad-cli.exe")],

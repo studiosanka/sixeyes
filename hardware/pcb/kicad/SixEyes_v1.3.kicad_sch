@@ -7,170 +7,12 @@
 	(title_block
 		(title "SixEyes Joint PCB")
 		(date "21 OCT 2026")
-		(rev "v1.2")
+		(rev "v1.3")
 		(company "Studio Sanka")
 		(comment 2 "VINCENT")
-		(comment 3 "SXE-PCB-v1.2-SCH")
+		(comment 3 "SXE-PCB-v1.3-SCH")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -1660,7 +1502,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:05B105K500PF3C1N0R"
+		(symbol "SixEyes_v1.3:05B105K500PF3C1N0R"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1686,7 +1528,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.2-W3.8-P5.08-D0.5"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.2-W3.8-P5.08-D0.5"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1851,7 +1693,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:1N5819_C2474"
+		(symbol "SixEyes_v1.3:1N5819_C2474"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1877,7 +1719,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
+			(property "Footprint" "SixEyes_v1.3:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2018,7 +1860,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:C241J333J20A201"
+		(symbol "SixEyes_v1.3:C241J333J20A201"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2044,7 +1886,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_L7.2-W2.5-P5.00-D0.6"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_L7.2-W2.5-P5.00-D0.6"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2209,7 +2051,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:CF1_4W-120Ω±5%T52"
+		(symbol "SixEyes_v1.3:CF1_4W-120Ω±5%T52"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2235,7 +2077,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+			(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2363,7 +2205,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:FG28X7R1H104KNT06"
+		(symbol "SixEyes_v1.3:FG28X7R1H104KNT06"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2389,7 +2231,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.0-W2.5-P5.00-D1.0"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.0-W2.5-P5.00-D1.0"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2554,7 +2396,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:KF128-5.08-2P"
+		(symbol "SixEyes_v1.3:KF128-5.08-2P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2580,7 +2422,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CONN-TH_P5.08_KF128-5.08-2P"
+			(property "Footprint" "SixEyes_v1.3:CONN-TH_P5.08_KF128-5.08-2P"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2719,7 +2561,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:KF350-3.5-2P"
+		(symbol "SixEyes_v1.3:KF350-3.5-2P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2745,7 +2587,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CONN-TH_P3.50_KF350-3.5-2P"
+			(property "Footprint" "SixEyes_v1.3:CONN-TH_P3.50_KF350-3.5-2P"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2884,7 +2726,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:LM2940CT-5.0"
+		(symbol "SixEyes_v1.3:LM2940CT-5.0"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2910,7 +2752,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:TO-220-3_L10.0-W4.5-P2.54-L"
+			(property "Footprint" "SixEyes_v1.3:TO-220-3_L10.0-W4.5-P2.54-L"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3067,7 +2909,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:MBR1060"
+		(symbol "SixEyes_v1.3:MBR1060"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3093,7 +2935,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:TO-220AC_L10.0-W4.5-P5.08-T"
+			(property "Footprint" "SixEyes_v1.3:TO-220AC_L10.0-W4.5-P5.08-T"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3234,7 +3076,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:MCP2562-E_P"
+		(symbol "SixEyes_v1.3:MCP2562-E_P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3260,7 +3102,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
+			(property "Footprint" "SixEyes_v1.3:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3507,7 +3349,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:MF1_4W-1.5KΩ±1%T52"
+		(symbol "SixEyes_v1.3:MF1_4W-1.5KΩ±1%T52"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3533,7 +3375,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+			(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3661,7 +3503,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:MF1_4W-10KΩ±1%T52"
+		(symbol "SixEyes_v1.3:MF1_4W-10KΩ±1%T52"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3687,7 +3529,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+			(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3815,7 +3657,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:MF1_4W-1KΩ±1%T52"
+		(symbol "SixEyes_v1.3:MF1_4W-1KΩ±1%T52"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3841,7 +3683,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+			(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3969,7 +3811,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:NXA25VB47M5*11_LO"
+		(symbol "SixEyes_v1.3:NXA25VB47M5*11_LO"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3995,7 +3837,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_BD5.0-P2.00-D0.8-FD"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_BD5.0-P2.00-D0.8-FD"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4170,7 +4012,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:NXH50V47012.5*20"
+		(symbol "SixEyes_v1.3:NXH50V47012.5*20"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4196,7 +4038,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_BD12.5-P5.00-D0.6-FD"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_BD12.5-P5.00-D0.6-FD"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4371,7 +4213,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:P6KE30A_C223958"
+		(symbol "SixEyes_v1.3:P6KE30A_C223958"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4397,7 +4239,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
+			(property "Footprint" "SixEyes_v1.3:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4538,7 +4380,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:RN1_4W6K2FT_BA1"
+		(symbol "SixEyes_v1.3:RN1_4W6K2FT_BA1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4564,7 +4406,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.4-L6.3-P10.30-D0.6"
+			(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.4-L6.3-P10.30-D0.6"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4692,7 +4534,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:S4B-XH-A"
+		(symbol "SixEyes_v1.3:S4B-XH-A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4718,7 +4560,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CONN-TH_S4B-XH-A-LF-SN"
+			(property "Footprint" "SixEyes_v1.3:CONN-TH_S4B-XH-A-LF-SN"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4893,7 +4735,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:SRP1265A-220M"
+		(symbol "SixEyes_v1.3:SRP1265A-220M"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4919,7 +4761,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:IND-SMD_L12.6-W12.5-SRP1265A-220M"
+			(property "Footprint" "SixEyes_v1.3:IND-SMD_L12.6-W12.5-SRP1265A-220M"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5084,7 +4926,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:UVR1H101MPD1TD"
+		(symbol "SixEyes_v1.3:UVR1H101MPD1TD"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5110,7 +4952,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:CAP-TH_BD8.0-P3.50-D0.6-FD"
+			(property "Footprint" "SixEyes_v1.3:CAP-TH_BD8.0-P3.50-D0.6-FD"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5299,7 +5141,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SixEyes_v1.2:XL4016E1"
+		(symbol "SixEyes_v1.3:XL4016E1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5325,7 +5167,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SixEyes_v1.2:TO-220-5L_L10.2-W4.5-P1.71-L"
+			(property "Footprint" "SixEyes_v1.3:TO-220-5L_L10.2-W4.5-P1.71-L"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5775,6 +5617,45 @@
 		)
 		(uuid "0bab7201-3a8e-45a5-8f20-e96b590ce5b9")
 	)
+	(text "EASE OF SOLDERING IMPROVEMENTS\n"
+		(exclude_from_sim no)
+		(at 70.866 261.112 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "0d1b67a4-ce23-4136-92e9-046e121c30f2")
+	)
+	(text "31.11.26\n"
+		(exclude_from_sim no)
+		(at 34.544 260.858 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "0fe88829-770f-4fbe-9e3e-74713aa73d94")
+	)
+	(text "VINCENT\n"
+		(exclude_from_sim no)
+		(at 106.934 260.858 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "2b164655-4c1d-4769-9e8f-7a2e46f8361d")
+	)
 	(text "Servo Rail Buck\n"
 		(exclude_from_sim no)
 		(at 244.348 28.702 0)
@@ -5800,6 +5681,32 @@
 			)
 		)
 		(uuid "3ae5ba61-d340-428a-aade-ef2e9d70969d")
+	)
+	(text "v1.3"
+		(exclude_from_sim no)
+		(at 21.59 260.604 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "3bafe55f-8460-4911-95ed-9724f6379103")
+	)
+	(text "VINCENT\n"
+		(exclude_from_sim no)
+		(at 130.81 260.858 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "3c23c786-9d40-4ee8-949f-9e38b4afd88d")
 	)
 	(text "5V Rail LDO\n"
 		(exclude_from_sim no)
@@ -6167,6 +6074,10 @@
 		(uuid "fe3ccc92-6fef-425a-8f93-2e099f4669b7")
 	)
 	(no_connect
+		(at 83.82 127)
+		(uuid "4f0954e0-fbae-4d22-a7d8-43f418eac735")
+	)
+	(no_connect
 		(at 104.14 195.58)
 		(uuid "52eee59d-5332-4e50-bb25-66052998da1f")
 	)
@@ -6384,16 +6295,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 139.7) (xy 73.66 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a3eb7e4-9f48-45c1-8a2f-1764eafe91db")
-	)
-	(wire
-		(pts
 			(xy 254 72.39) (xy 254 76.2)
 		)
 		(stroke
@@ -6461,16 +6362,6 @@
 			(type default)
 		)
 		(uuid "3fa5094f-cfac-4f41-9c96-4cb1f90c9a2b")
-	)
-	(wire
-		(pts
-			(xy 208.28 115.57) (xy 208.28 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4047d65c-f9f7-4377-9b87-62f86a0ba84b")
 	)
 	(wire
 		(pts
@@ -6674,17 +6565,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 127) (xy 83.82 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "616cc4a0-b56e-48f6-9581-db05f5f3a1af")
-	)
-	(wire
-		(pts
-			(xy 364.49 133.35) (xy 364.49 135.89)
+			(xy 364.49 130.81) (xy 364.49 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7372,16 +7253,6 @@
 		)
 		(uuid "07e76cc8-d40f-434c-8038-d931d974013f")
 	)
-	(label "VREF_DR"
-		(at 208.28 115.57 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "0d14950f-5b37-4a07-be47-93623e2424e4")
-	)
 	(label "UART_RX"
 		(at 83.82 119.38 180)
 		(effects
@@ -7522,16 +7393,6 @@
 		)
 		(uuid "640336ad-370f-4ac0-bae7-e35f699458a3")
 	)
-	(label "VREF_DR"
-		(at 73.66 139.7 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "660b9d72-54c7-43a8-b305-87630ba950f0")
-	)
 	(label "M_2A"
 		(at 232.41 129.54 0)
 		(effects
@@ -7591,16 +7452,6 @@
 			(justify left bottom)
 		)
 		(uuid "8f0e8415-9136-4e1f-9786-81a2ed353287")
-	)
-	(label "DIAG"
-		(at 210.82 116.84 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left bottom)
-		)
-		(uuid "91be3baa-580d-4344-a566-04225205bb5b")
 	)
 	(label "MS2"
 		(at 200.66 127 180)
@@ -7802,18 +7653,8 @@
 		)
 		(uuid "f79963f0-e206-4f0e-bf0c-0200e2210c6d")
 	)
-	(label "VREF_ADC"
-		(at 83.82 127 180)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8519170-d133-404b-87fa-8c78ef889d8a")
-	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MBR1060")
+		(lib_id "SixEyes_v1.3:MBR1060")
 		(at 248.92 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -7851,7 +7692,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:TO-220AC_L10.0-W4.5-P5.08-T"
+		(property "Footprint" "SixEyes_v1.3:TO-220AC_L10.0-W4.5-P5.08-T"
 			(at 248.92 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7924,7 +7765,7 @@
 			(uuid "af9eb9dd-833c-4bcd-b6ec-47ea1d2cdc70")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "DBK1")
 					(unit 1)
@@ -7933,7 +7774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-10KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-10KΩ±1%T52")
 		(at 200.66 116.84 270)
 		(unit 1)
 		(body_style 1)
@@ -7954,7 +7795,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MF1/4W-10KΩ±1% T52"
+		(property "Value" "10K"
 			(at 185.166 117.856 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +7806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8038,7 +7879,7 @@
 			(uuid "a179a9eb-77da-47aa-9087-045d865ec292")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "R4")
 					(unit 1)
@@ -8047,7 +7888,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:FG28X7R1H104KNT06")
+		(lib_id "SixEyes_v1.3:FG28X7R1H104KNT06")
 		(at 349.25 130.81 270)
 		(unit 1)
 		(body_style 1)
@@ -8068,7 +7909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FG28X7R1H104KNT06"
+		(property "Value" "100nF"
 			(at 352.044 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8079,7 +7920,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.0-W2.5-P5.00-D1.0"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.0-W2.5-P5.00-D1.0"
 			(at 341.63 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8152,7 +7993,7 @@
 			(uuid "5be219a2-4160-4a31-b9a2-d0367e18aecb")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CCN2")
 					(unit 1)
@@ -8161,7 +8002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:LM2940CT-5.0")
+		(lib_id "SixEyes_v1.3:LM2940CT-5.0")
 		(at 349.25 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -8199,7 +8040,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:TO-220-3_L10.0-W4.5-P2.54-L"
+		(property "Footprint" "SixEyes_v1.3:TO-220-3_L10.0-W4.5-P2.54-L"
 			(at 359.41 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8275,7 +8116,7 @@
 			(uuid "3c79578f-95e5-4743-b2f7-544faf40c2d5")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "ULD1")
 					(unit 1)
@@ -8358,7 +8199,7 @@
 			(uuid "c0f52bf0-5654-4f90-afc5-4b29336a299b")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR08")
 					(unit 1)
@@ -8442,91 +8283,9 @@
 			(uuid "f616a4aa-110a-46e0-9ce6-004c35d3bfea")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 369.57 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17724418-641d-4cc2-8c52-0c852f9ef5c3")
-		(property "Reference" "JCN3"
-			(at 372.11 131.445 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 372.11 132.715 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 369.57 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 369.57 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 369.57 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d5065663-94f7-478a-918a-0e0fe143f194")
-		)
-		(pin "1"
-			(uuid "3924e987-92b2-43ce-806e-724b71e01426")
-		)
-		(instances
-			(project "SixEyes_v1.2"
-				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "JCN3")
 					(unit 1)
 				)
 			)
@@ -8607,7 +8366,7 @@
 			(uuid "f6c1a844-1385-4e97-aff2-3c805d68a247")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR024")
 					(unit 1)
@@ -8690,7 +8449,7 @@
 			(uuid "0d5716a7-c2ce-4ab6-8d37-d85abf3d33b3")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR023")
 					(unit 1)
@@ -8699,7 +8458,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:05B105K500PF3C1N0R")
+		(lib_id "SixEyes_v1.3:05B105K500PF3C1N0R")
 		(at 236.22 39.37 90)
 		(unit 1)
 		(body_style 1)
@@ -8723,7 +8482,7 @@
 				)
 			)
 		)
-		(property "Value" "05B105K500PF3C1N0R"
+		(property "Value" "1uF"
 			(at 236.22 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8736,7 +8495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.2-W3.8-P5.08-D0.5"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.2-W3.8-P5.08-D0.5"
 			(at 248.92 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8809,7 +8568,7 @@
 			(uuid "695ed1d5-aa57-40e8-a0d6-8845c089d160")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CC1")
 					(unit 1)
@@ -8818,7 +8577,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:C241J333J20A201")
+		(lib_id "SixEyes_v1.3:C241J333J20A201")
 		(at 275.59 54.61 90)
 		(unit 1)
 		(body_style 1)
@@ -8839,7 +8598,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C241J333J20A201"
+		(property "Value" "33nF"
 			(at 278.384 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +8609,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L7.2-W2.5-P5.00-D0.6"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L7.2-W2.5-P5.00-D0.6"
 			(at 283.21 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8923,7 +8682,7 @@
 			(uuid "9cb6563a-f7ee-4c38-9c5d-f88143b0eac1")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CF1")
 					(unit 1)
@@ -9006,7 +8765,7 @@
 			(uuid "f749e501-1656-4312-9aee-626b2f48d802")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR011")
 					(unit 1)
@@ -9015,7 +8774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:KF128-5.08-2P")
+		(lib_id "SixEyes_v1.3:KF128-5.08-2P")
 		(at 146.05 49.53 0)
 		(mirror y)
 		(unit 1)
@@ -9054,7 +8813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CONN-TH_P5.08_KF128-5.08-2P"
+		(property "Footprint" "SixEyes_v1.3:CONN-TH_P5.08_KF128-5.08-2P"
 			(at 146.05 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9127,7 +8886,7 @@
 			(uuid "a47b3057-b94a-414c-a511-f88975fd0f2e")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JPW2")
 					(unit 1)
@@ -9203,7 +8962,7 @@
 			)
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "M1")
 					(unit 1)
@@ -9212,7 +8971,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:05B105K500PF3C1N0R")
+		(lib_id "SixEyes_v1.3:05B105K500PF3C1N0R")
 		(at 220.98 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -9233,7 +8992,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "05B105K500PF3C1N0R"
+		(property "Value" "1uF"
 			(at 224.028 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9244,7 +9003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.2-W3.8-P5.08-D0.5"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.2-W3.8-P5.08-D0.5"
 			(at 220.98 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9317,7 +9076,7 @@
 			(uuid "2ac0e391-7c09-49e4-beae-62c99afcb3a3")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "C1")
 					(unit 1)
@@ -9326,7 +9085,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:NXH50V47012.5*20")
+		(lib_id "SixEyes_v1.3:NXH50V47012.5*20")
 		(at 213.36 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -9347,7 +9106,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NXH 50V470 12.5*20"
+		(property "Value" "470uF 50V"
 			(at 216.662 72.898 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9117,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_BD12.5-P5.00-D0.6-FD"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_BD12.5-P5.00-D0.6-FD"
 			(at 213.36 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9431,7 +9190,7 @@
 			(uuid "f8550a45-40ae-4206-859f-e3eb727d2076")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CIN1")
 					(unit 1)
@@ -9440,7 +9199,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-1KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-1KΩ±1%T52")
 		(at 218.44 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -9461,7 +9220,7 @@
 				)
 			)
 		)
-		(property "Value" "MF1/4W-1KΩ±1% T52"
+		(property "Value" "1K"
 			(at 218.44 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9471,7 +9230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 218.44 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9544,7 +9303,7 @@
 			(uuid "c262d7b7-d919-4118-9aa3-57e9fc659e55")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "RSV1")
 					(unit 1)
@@ -9553,7 +9312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:CF1_4W-120Ω±5%T52")
+		(lib_id "SixEyes_v1.3:CF1_4W-120Ω±5%T52")
 		(at 364.49 125.73 90)
 		(unit 1)
 		(body_style 1)
@@ -9574,7 +9333,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CF1/4W-120Ω±5%T52"
+		(property "Value" "120R"
 			(at 365.76 126.238 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9585,7 +9344,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 372.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9658,7 +9417,7 @@
 			(uuid "c16afcb4-b895-49c6-9c12-60b443c8ffe1")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "RCN1")
 					(unit 1)
@@ -9667,116 +9426,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_custom:Standoff_M3_8")
-		(at 346.71 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4558928a-3d3f-4f42-90f6-3f9612c1559a")
-		(property "Reference" "SO4"
-			(at 350.52 207.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3x8 brass standoff"
-			(at 350.52 209.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SixEyes_custom:Standoff_M3_8mm_Hex"
-			(at 346.71 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e07224c868ba92d8b3bc22a0f41c0dcb.pdf?productCode=C551328"
-			(at 346.71 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 346.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Shuntian"
-			(at 346.71 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "M3*8"
-			(at 346.71 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C551328"
-			(at 346.71 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "SixEyes_v1.2"
-				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "SO4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SixEyes_v1.2:XL4016E1")
+		(lib_id "SixEyes_v1.3:XL4016E1")
 		(at 241.3 53.34 90)
 		(unit 1)
 		(body_style 1)
@@ -9812,7 +9462,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:TO-220-5L_L10.2-W4.5-P1.71-L"
+		(property "Footprint" "SixEyes_v1.3:TO-220-5L_L10.2-W4.5-P1.71-L"
 			(at 259.08 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9894,7 +9544,7 @@
 			(uuid "27130004-9f00-4693-8a46-8d8b1f657b02")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "UBK1")
 					(unit 1)
@@ -9977,7 +9627,7 @@
 			(uuid "d34be537-ba1d-4f5a-a9ca-ffd6f4fca4ba")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR013")
 					(unit 1)
@@ -10011,7 +9661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "ESP32"
 			(at 91.44 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10089,7 +9739,7 @@
 			(uuid "b85d70a7-e370-4311-800c-2140f038cc9f")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JMC1")
 					(unit 1)
@@ -10098,7 +9748,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-1KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-1KΩ±1%T52")
 		(at 76.2 124.46 270)
 		(unit 1)
 		(body_style 1)
@@ -10119,7 +9769,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MF1/4W-1KΩ±1% T52"
+		(property "Value" "1K"
 			(at 61.214 125.984 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10130,7 +9780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 68.58 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10203,7 +9853,7 @@
 			(uuid "eedbc765-a286-4daf-95f3-10219f240bfd")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "R3")
 					(unit 1)
@@ -10212,7 +9862,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:RN1_4W6K2FT_BA1")
+		(lib_id "SixEyes_v1.3:RN1_4W6K2FT_BA1")
 		(at 267.97 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -10233,7 +9883,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN 1/4W 6K2 F T/B A1"
+		(property "Value" "6.2K"
 			(at 270.002 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10244,7 +9894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.4-L6.3-P10.30-D0.6"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.4-L6.3-P10.30-D0.6"
 			(at 260.35 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10317,7 +9967,7 @@
 			(uuid "74df1004-4ef0-4bf7-bee8-4dd9bd8bf4ac")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "R2")
 					(unit 1)
@@ -10401,7 +10051,7 @@
 			(uuid "cf5290dd-dea4-4e92-9368-6655fd923831")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR05")
 					(unit 1)
@@ -10510,7 +10160,7 @@
 			)
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "SO3")
 					(unit 1)
@@ -10594,7 +10244,7 @@
 			(uuid "1849732b-d3c7-496c-a56b-115665c11d6e")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR014")
 					(unit 1)
@@ -10678,7 +10328,7 @@
 			(uuid "f9605a1d-2865-40b9-b57c-e771e980f700")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR06")
 					(unit 1)
@@ -10698,7 +10348,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "767bf961-92e0-4ef0-890f-3e9f414b7785")
-		(property "Reference" "JSV1"
+		(property "Reference" "J1"
 			(at 233.68 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10763,9 +10413,9 @@
 			(uuid "45651a34-ef34-4259-a146-049e194d206c")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "JSV1")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -10872,91 +10522,9 @@
 			)
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "SO1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 208.28 121.92 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d85ef43-eac4-4301-8061-ac5127c92f19")
-		(property "Reference" "JDR4"
-			(at 209.804 124.206 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 213.868 125.222 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 208.28 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 208.28 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "baba2287-0015-48a6-a5e4-e9c576627a94")
-		)
-		(pin "2"
-			(uuid "ab1c19bf-c452-4163-af59-58c88c88d848")
-		)
-		(instances
-			(project "SixEyes_v1.2"
-				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "JDR4")
 					(unit 1)
 				)
 			)
@@ -11037,7 +10605,7 @@
 			(uuid "ca2619f9-7b76-42ca-b719-64cf605e3413")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR021")
 					(unit 1)
@@ -11120,7 +10688,7 @@
 			(uuid "95b9544e-4bec-4775-9c6d-53aa52c56c69")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR022")
 					(unit 1)
@@ -11129,7 +10697,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:KF350-3.5-2P")
+		(lib_id "SixEyes_v1.3:KF350-3.5-2P")
 		(at 146.05 60.96 0)
 		(mirror y)
 		(unit 1)
@@ -11166,7 +10734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CONN-TH_P3.50_KF350-3.5-2P"
+		(property "Footprint" "SixEyes_v1.3:CONN-TH_P3.50_KF350-3.5-2P"
 			(at 146.05 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -11239,7 +10807,7 @@
 			(uuid "75efcc19-b46e-4cde-b47c-d44ac8725c45")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JCN2")
 					(unit 1)
@@ -11248,7 +10816,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:P6KE30A_C223958")
+		(lib_id "SixEyes_v1.3:P6KE30A_C223958")
 		(at 76.2 50.8 90)
 		(mirror x)
 		(unit 1)
@@ -11272,7 +10840,7 @@
 				)
 			)
 		)
-		(property "Value" "P6KE30A_C223958"
+		(property "Value" "P6KE30A"
 			(at 85.598 51.562 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +10853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
+		(property "Footprint" "SixEyes_v1.3:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
 			(at 83.82 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11358,7 +10926,7 @@
 			(uuid "5f52e98d-f096-445b-85bb-4184eba14aac")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "DPW1")
 					(unit 1)
@@ -11367,7 +10935,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:NXA25VB47M5*11_LO")
+		(lib_id "SixEyes_v1.3:NXA25VB47M5*11_LO")
 		(at 355.6 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -11388,7 +10956,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NXA25VB47M5*11_LO"
+		(property "Value" "47uF 25V"
 			(at 360.172 61.722 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11399,7 +10967,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_BD5.0-P2.00-D0.8-FD"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_BD5.0-P2.00-D0.8-FD"
 			(at 355.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11472,7 +11040,7 @@
 			(uuid "8efa66b2-1635-4e12-b4e1-75ba927a5328")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "COUT_LD1")
 					(unit 1)
@@ -11481,7 +11049,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-1.5KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-1.5KΩ±1%T52")
 		(at 261.62 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -11502,7 +11070,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MF1/4W-1.5KΩ±1% T52"
+		(property "Value" "1.5K"
 			(at 263.398 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11513,7 +11081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 254 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11586,7 +11154,7 @@
 			(uuid "5477afbe-8e7b-4cdf-8c39-d1866c53f0d6")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "R1")
 					(unit 1)
@@ -11669,7 +11237,7 @@
 			(uuid "042e749c-a429-482b-b9be-5079f1fc95b3")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR012")
 					(unit 1)
@@ -11678,7 +11246,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:05B105K500PF3C1N0R")
+		(lib_id "SixEyes_v1.3:05B105K500PF3C1N0R")
 		(at 275.59 69.85 0)
 		(unit 1)
 		(body_style 1)
@@ -11699,7 +11267,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "05B105K500PF3C1N0R"
+		(property "Value" "1uF"
 			(at 278.384 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11710,7 +11278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.2-W3.8-P5.08-D0.5"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.2-W3.8-P5.08-D0.5"
 			(at 275.59 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11783,7 +11351,7 @@
 			(uuid "cc234640-25c1-4c1a-8793-d927062db2d8")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "C2")
 					(unit 1)
@@ -11792,7 +11360,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:FG28X7R1H104KNT06")
+		(lib_id "SixEyes_v1.3:FG28X7R1H104KNT06")
 		(at 312.42 130.81 270)
 		(unit 1)
 		(body_style 1)
@@ -11813,7 +11381,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FG28X7R1H104KNT06"
+		(property "Value" "100nF"
 			(at 315.214 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11824,7 +11392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.0-W2.5-P5.00-D1.0"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.0-W2.5-P5.00-D1.0"
 			(at 304.8 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -11897,7 +11465,7 @@
 			(uuid "2180958d-dd40-48d8-af27-df369a6ea3e4")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CCN1")
 					(unit 1)
@@ -11980,7 +11548,7 @@
 			(uuid "29fea54c-2be7-4d7f-afd8-b1f8c801c826")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR09")
 					(unit 1)
@@ -12014,7 +11582,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "TMC2209"
 			(at 223.52 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12086,7 +11654,7 @@
 			(uuid "73a36526-7cae-4a1c-9fd5-ee0fec8664a3")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JDR2")
 					(unit 1)
@@ -12120,7 +11688,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "TMC2209"
 			(at 208.28 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12192,7 +11760,7 @@
 			(uuid "73afb9c7-f0af-438a-85d5-27e65dd90f66")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JDR1")
 					(unit 1)
@@ -12201,7 +11769,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:FG28X7R1H104KNT06")
+		(lib_id "SixEyes_v1.3:FG28X7R1H104KNT06")
 		(at 342.9 60.96 270)
 		(unit 1)
 		(body_style 1)
@@ -12222,7 +11790,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FG28X7R1H104KNT06"
+		(property "Value" "100nF"
 			(at 326.39 61.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12233,7 +11801,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_L4.0-W2.5-P5.00-D1.0"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_L4.0-W2.5-P5.00-D1.0"
 			(at 335.28 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12306,7 +11874,7 @@
 			(uuid "27cdb8d2-4e53-4b17-a3d3-9b8ab2b4b269")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CIN_LD1")
 					(unit 1)
@@ -12326,7 +11894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9da7bfe-c5c2-422d-9cdd-4ee45d283a69")
-		(property "Reference" "JSV3"
+		(property "Reference" "J3"
 			(at 233.68 207.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12391,9 +11959,9 @@
 			(uuid "9a4984f3-4427-496f-8c42-ca4ea33e764c")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "JSV3")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -12486,7 +12054,7 @@
 			(uuid "51421248-817f-48fd-bf24-5df39544c8cf")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "U1")
 					(unit 1)
@@ -12570,7 +12138,7 @@
 			(uuid "32b4c018-cb45-460c-b98a-af68bb82a1e2")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR07")
 					(unit 1)
@@ -12653,7 +12221,7 @@
 			(uuid "5eaf0e9e-8f35-4ea9-8657-72e1349d89a8")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR03")
 					(unit 1)
@@ -12662,121 +12230,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-10KΩ±1%T52")
-		(at 73.66 132.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c61d6195-211f-455f-a46f-442303bf4449")
-		(property "Reference" "R5"
-			(at 71.882 134.366 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MF1/4W-10KΩ±1% T52"
-			(at 72.136 133.096 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
-			(at 81.28 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_10KR-1002-1_C119347.html"
-			(at 83.82 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 73.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "CCO(千志电子)"
-			(at 86.36 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MF1/4W-10KΩ±1% T"
-			(at 88.9 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C119347"
-			(at 91.44 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea64e42c-859e-4a29-b787-690e12738b40")
-		)
-		(pin "2"
-			(uuid "0df99f5d-1a84-4aa7-a7c2-5c72daac1695")
-		)
-		(instances
-			(project "SixEyes_v1.2"
-				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SixEyes_v1.2:UVR1H101MPD1TD")
+		(lib_id "SixEyes_v1.3:UVR1H101MPD1TD")
 		(at 217.17 123.19 270)
 		(unit 1)
 		(body_style 1)
@@ -12797,7 +12251,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UVR1H101MPD1TD"
+		(property "Value" "100uF 50V"
 			(at 219.71 118.618 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12808,7 +12262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CAP-TH_BD8.0-P3.50-D0.6-FD"
+		(property "Footprint" "SixEyes_v1.3:CAP-TH_BD8.0-P3.50-D0.6-FD"
 			(at 209.55 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12881,7 +12335,7 @@
 			(uuid "9d4e2dd3-2034-4d71-82d3-45f1e3d3a292")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "CDR1")
 					(unit 1)
@@ -12890,7 +12344,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-1KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-1KΩ±1%T52")
 		(at 218.44 194.31 0)
 		(unit 1)
 		(body_style 1)
@@ -12911,7 +12365,7 @@
 				)
 			)
 		)
-		(property "Value" "MF1/4W-1KΩ±1% T52"
+		(property "Value" "1K"
 			(at 218.44 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12921,7 +12375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 218.44 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -12994,7 +12448,7 @@
 			(uuid "5045fe97-b05e-4bac-bfc2-f5c6c94ad800")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "RSV2")
 					(unit 1)
@@ -13027,7 +12481,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "16V1000UF"
+		(property "Value" "1000uF 16V"
 			(at 265.176 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13081,7 +12535,7 @@
 			(uuid "894dd153-1ad6-4b05-af25-fbad85d1786f")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "COUT1")
 					(unit 1)
@@ -13164,7 +12618,7 @@
 			(uuid "bb32bc4d-f119-4281-b7fa-1c288bc22e08")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR016")
 					(unit 1)
@@ -13173,7 +12627,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:1N5819_C2474")
+		(lib_id "SixEyes_v1.3:1N5819_C2474")
 		(at 114.3 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -13195,7 +12649,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N5819_C2474"
+		(property "Value" "1N5819"
 			(at 118.11 113.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13206,7 +12660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
+		(property "Footprint" "SixEyes_v1.3:DO-41_BD2.4-L4.7-P8.70-D0.9-FD"
 			(at 106.68 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13279,7 +12733,7 @@
 			(uuid "b10dea3e-ce5a-4324-ae85-d83b07c1f754")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "D1")
 					(unit 1)
@@ -13288,7 +12742,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:KF128-5.08-2P")
+		(lib_id "SixEyes_v1.3:KF128-5.08-2P")
 		(at 68.58 46.99 0)
 		(mirror y)
 		(unit 1)
@@ -13327,7 +12781,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CONN-TH_P5.08_KF128-5.08-2P"
+		(property "Footprint" "SixEyes_v1.3:CONN-TH_P5.08_KF128-5.08-2P"
 			(at 68.58 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13400,7 +12854,7 @@
 			(uuid "f1e76570-cb70-4bf3-bf0c-64796beb9556")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JPW1")
 					(unit 1)
@@ -13483,7 +12937,7 @@
 			(uuid "162e48f4-944f-4e95-b93a-2321b723eff1")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR02")
 					(unit 1)
@@ -13492,7 +12946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MCP2562-E_P")
+		(lib_id "SixEyes_v1.3:MCP2562-E_P")
 		(at 332.74 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -13515,7 +12969,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP2562-E/P"
+		(property "Value" "MCP2562"
 			(at 332.74 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13528,7 +12982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
+		(property "Footprint" "SixEyes_v1.3:PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL"
 			(at 332.74 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13619,7 +13073,7 @@
 			(uuid "334c27d2-41c4-4b32-b9b9-5a100d2a712e")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "UCN1")
 					(unit 1)
@@ -13702,7 +13156,7 @@
 			(uuid "ccc860cf-1246-4076-9389-731575703831")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR017")
 					(unit 1)
@@ -13785,7 +13239,7 @@
 			(uuid "b841e443-864c-41db-9d7a-e16367c6d814")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR015")
 					(unit 1)
@@ -13794,7 +13248,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:MF1_4W-1KΩ±1%T52")
+		(lib_id "SixEyes_v1.3:MF1_4W-1KΩ±1%T52")
 		(at 218.44 205.74 0)
 		(unit 1)
 		(body_style 1)
@@ -13815,7 +13269,7 @@
 				)
 			)
 		)
-		(property "Value" "MF1/4W-1KΩ±1% T52"
+		(property "Value" "1K"
 			(at 218.44 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13825,7 +13279,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:RES-TH_BD2.3-L6.5-P10.50-D0.5"
+		(property "Footprint" "SixEyes_v1.3:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 			(at 218.44 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -13898,7 +13352,7 @@
 			(uuid "5d9c9e4f-d7cc-46eb-9bf3-28e1b7f962da")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "RSV3")
 					(unit 1)
@@ -13932,7 +13386,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "ESP32"
 			(at 106.68 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14010,7 +13464,7 @@
 			(uuid "8f3ef13d-7b10-481b-af41-0ac22239fe5c")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JMC2")
 					(unit 1)
@@ -14093,7 +13547,7 @@
 			(uuid "74e23e34-c6a1-42de-93de-a6856934cb32")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR019")
 					(unit 1)
@@ -14177,7 +13631,7 @@
 			(uuid "2e995640-b320-4fbd-94cd-d192c1eb4822")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR04")
 					(unit 1)
@@ -14260,7 +13714,7 @@
 			(uuid "341a1355-041b-47bf-a0b3-57f00f8e3bba")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR020")
 					(unit 1)
@@ -14269,7 +13723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:S4B-XH-A")
+		(lib_id "SixEyes_v1.3:S4B-XH-A")
 		(at 243.84 130.81 0)
 		(mirror x)
 		(unit 1)
@@ -14302,7 +13756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CONN-TH_S4B-XH-A-LF-SN"
+		(property "Footprint" "SixEyes_v1.3:CONN-TH_S4B-XH-A-LF-SN"
 			(at 243.84 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14381,7 +13835,7 @@
 			(uuid "0b7fb43f-8a35-4fbc-899e-a0f69730e07b")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JDR3")
 					(unit 1)
@@ -14390,116 +13844,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_custom:Standoff_M3_8")
-		(at 346.71 195.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef728086-f796-4f20-b8e8-b801fc392bc3")
-		(property "Reference" "SO2"
-			(at 350.52 194.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3x8 brass standoff"
-			(at 350.52 196.8499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SixEyes_custom:Standoff_M3_8mm_Hex"
-			(at 346.71 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e07224c868ba92d8b3bc22a0f41c0dcb.pdf?productCode=C551328"
-			(at 346.71 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 346.71 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Shuntian"
-			(at 346.71 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "M3*8"
-			(at 346.71 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C551328"
-			(at 346.71 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "SixEyes_v1.2"
-				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "SO2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SixEyes_v1.2:SRP1265A-220M")
+		(lib_id "SixEyes_v1.3:SRP1265A-220M")
 		(at 250.19 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -14519,7 +13864,7 @@
 				)
 			)
 		)
-		(property "Value" "SRP1265A-220M"
+		(property "Value" "22uH"
 			(at 250.19 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14529,7 +13874,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:IND-SMD_L12.6-W12.5-SRP1265A-220M"
+		(property "Footprint" "SixEyes_v1.3:IND-SMD_L12.6-W12.5-SRP1265A-220M"
 			(at 250.19 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14602,7 +13947,7 @@
 			(uuid "614f902f-1a81-4533-a3d0-cf34835ab088")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "LBK1")
 					(unit 1)
@@ -14686,7 +14031,7 @@
 			(uuid "0f0739a8-07ad-4e60-a65a-8a3231857224")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR018")
 					(unit 1)
@@ -14695,7 +14040,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SixEyes_v1.2:KF350-3.5-2P")
+		(lib_id "SixEyes_v1.3:KF350-3.5-2P")
 		(at 68.58 66.04 0)
 		(mirror y)
 		(unit 1)
@@ -14732,7 +14077,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SixEyes_v1.2:CONN-TH_P3.50_KF350-3.5-2P"
+		(property "Footprint" "SixEyes_v1.3:CONN-TH_P3.50_KF350-3.5-2P"
 			(at 68.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -14805,7 +14150,7 @@
 			(uuid "26878ac7-1d5b-4805-8296-2b670236fb77")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "JCN1")
 					(unit 1)
@@ -14888,7 +14233,7 @@
 			(uuid "25d86172-c6d8-445f-86a1-85e5a304d124")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
 					(reference "#PWR010")
 					(unit 1)
@@ -14908,7 +14253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fab5b902-9096-41f1-9b15-22269533e752")
-		(property "Reference" "JSV2"
+		(property "Reference" "J2"
 			(at 233.68 195.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14973,9 +14318,9 @@
 			(uuid "3ddbe829-ee2b-4675-9ea6-d9499d149c2e")
 		)
 		(instances
-			(project "SixEyes_v1.2"
+			(project "SixEyes_v1.3"
 				(path "/27717971-6a2b-4abd-afc0-04333ecf3b00"
-					(reference "JSV2")
+					(reference "J2")
 					(unit 1)
 				)
 			)

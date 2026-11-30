@@ -20,8 +20,8 @@ not counting the power supply and a computer (this is [still being verified](ref
 
 | Part | State |
 |---|---|
-| Board design (circuit, parts list) | written (v1.2) |
-| KiCad schematic and PCB layout | finished (v1.2), with signed drawings and fabrication files; not yet built or tested |
+| Board design (circuit, parts list) | written (v1.3) |
+| KiCad schematic and PCB layout | finished (v1.3), with a schematic drawing and fabrication files; not yet built or tested |
 | Cost check (S$250 claim) | in progress: the [budget](reference/BUDGET.md) has everything priced except the mechanical parts |
 | Firmware | builds for all four board roles; **not yet tested on hardware**, several parts are stubs |
 | 3D-printable parts | not published yet |

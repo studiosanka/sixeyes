@@ -53,10 +53,10 @@ jobs:
           for env in v1_base v1_shoulder_l v1_shoulder_r v1_elbow; do
             cp "firmware/joint_node/.pio/build/$env/firmware.bin" "release/sixeyes-$env-$NAME.bin"
           done
-          cp hardware/pcb/bom/v1.2_BOM_LCSC.csv release/
-          # Zip the manufacturing files and printable parts only when they contain more than the README.
-          if [ -n "$(find hardware/pcb/gerbers -type f ! -name README.md)" ]; then
-            (cd hardware/pcb/gerbers && zip -r "../../../release/sixeyes-gerbers-$NAME.zip" . -x README.md)
+          cp hardware/pcb/bom/v1.3_BOM_LCSC.csv release/
+          # The manufacturing files are already one zip (upload it to the PCB maker as it is). Printable parts are zipped only when they contain more than the README.
+          if [ -f hardware/pcb/gerbers/SXE-PCB-v1.3-FAB.zip ]; then
+            cp hardware/pcb/gerbers/SXE-PCB-v1.3-FAB.zip "release/sixeyes-gerbers-$NAME.zip"
           fi
           if [ -n "$(find hardware/mechanical/stl -type f ! -name README.md)" ]; then
             (cd hardware/mechanical/stl && zip -r "../../../release/sixeyes-stl-$NAME.zip" . -x README.md)

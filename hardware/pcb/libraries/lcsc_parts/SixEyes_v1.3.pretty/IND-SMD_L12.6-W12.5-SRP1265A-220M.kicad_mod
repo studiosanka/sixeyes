@@ -23,7 +23,7 @@
 	(fp_line (start -6.30 -6.35) (end 6.30 -6.35) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 6.30 -6.35) (end 6.30 6.15) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 6.30 6.15) (end -6.30 6.15) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.2.3dshapes/IND-SMD_L12.6-W12.5-SRP1265A-220M.wrl"
+	(model "${KIPRJMOD}/../libraries/lcsc_parts/SixEyes_v1.3.3dshapes/IND-SMD_L12.6-W12.5-SRP1265A-220M.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

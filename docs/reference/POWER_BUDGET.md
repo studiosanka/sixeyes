@@ -1,8 +1,8 @@
-# Power and current budget (v1.2, draft)
+# Power and current budget (v1.3, draft)
 
 **Status: draft, all numbers are estimates.** Nothing here has been measured on a real arm yet. Each number says where it comes from. Replace the estimates with bench measurements when you have them (see [what to measure](#what-to-measure)).
 
-This page answers four questions: how much current each board draws from the 24 V supply, how much each wire segment of the daisy chain carries, what wire and fuse that needs, and whether the servo rail copes. The board design is in the [PCB design reference](v1.2_PCB_Design_Reference.md) (§2 power, §9 connectors); the torque side is in the [gearbox torque budget](GEARBOX_TORQUE_BUDGET.md).
+This page answers four questions: how much current each board draws from the 24 V supply, how much each wire segment of the daisy chain carries, what wire and fuse that needs, and whether the servo rail copes. The board design is in the [PCB design reference](v1.3_PCB_Design_Reference.md) (§2 power, §9 connectors); the torque side is in the [gearbox torque budget](GEARBOX_TORQUE_BUDGET.md).
 
 ## 1. The power path
 

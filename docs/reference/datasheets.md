@@ -12,5 +12,5 @@ Manufacturer pages for the main parts. We link to them instead of storing copies
 | MCP2562 CAN transceiver | [LCSC product page (datasheet link on the page)](https://www.lcsc.com/product-detail/C640345.html) |
 | M3 hex standoffs (Shuntian) | [LCSC product page for the 8 mm part, C551328](https://www.lcsc.com/product-detail/C551328.html); the datasheet there covers the whole M3 x 3 to 30 mm family |
 
-Every other part in the [bill of materials](../../hardware/pcb/bom/v1.2_BOM_LCSC.csv) has its LCSC part
+Every other part in the [bill of materials](../../hardware/pcb/bom/v1.3_BOM_LCSC.csv) has its LCSC part
 number in the first column. Search that number on [lcsc.com](https://www.lcsc.com) for its page and datasheet.

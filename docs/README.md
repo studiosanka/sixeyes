@@ -8,7 +8,7 @@ planned but not written yet.
 | 1 | [Overview: what you are building](01-overview.md) | draft |
 | 2 | [Parts and bill of materials](02-parts-and-bom.md) | draft |
 | 3 | [Print the mechanics](03-print-the-mechanics.md) | coming soon |
-| 4 | [Build the PCB](04-build-the-pcb.md) | draft (the first board is built and its electronics are bench-tested: check against your board's silkscreen) |
+| 4 | [Build the PCB](04-build-the-pcb.md) | draft (the v1.3 board is not built yet; its electronics were bench-tested on an earlier revision: check against your board's silkscreen) |
 | 5 | [Flash the firmware](05-flash-the-firmware.md) | draft (flashing works; motion and homing are written but never run on a real motor) |
 | 6 | [Assemble and test](06-assemble-and-test.md) | draft (partly written; not tested on a real arm) |
 
@@ -16,7 +16,7 @@ planned but not written yet.
 
 | Document | What it covers |
 |---|---|
-| [PCB design reference (v1.2)](reference/v1.2_PCB_Design_Reference.md) | The joint board: circuit, pin map, parts, wiring, motor mounting |
+| [PCB design reference (v1.3)](reference/v1.3_PCB_Design_Reference.md) | The joint board: circuit, pin map, parts, wiring, motor mounting |
 | [Budget: the S$250 claim](reference/BUDGET.md) | Every cost line for the whole arm with low, average and high prices from a price survey, and the room left under S$250 |
 | [Power and current budget](reference/POWER_BUDGET.md) | Current per board and per wire segment, wire gauge, voltage drop, fuse and supply sizing, and the servo rail limit (draft, estimates) |
 | [Gearbox torque budget](reference/GEARBOX_TORQUE_BUDGET.md) | Torque needed per joint and what the NEMA17 motors and 1:25 cycloidal gearboxes provide |

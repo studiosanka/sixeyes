@@ -8,8 +8,8 @@ This is the shopping list for one arm (four joint boards). The same list is in [
 
 | Group | Item | Specification | Qty | Where to buy | In [budget](reference/BUDGET.md) | Notes |
 |---|---|---|---|---|---|---|
-| PCB | Joint board PCB v1.2 (bare) | 4 layers, 1.6 mm, HASL, 44.76 x 58.41 mm, 0.3 mm drills | 4 (order 5) | JLCPCB, files in hardware/pcb/gerbers | yes | One design, built four times: Base, Shoulder L, Shoulder R, Elbow. |
-| PCB | LCSC parts for the 4 boards | 26 lines, see hardware/pcb/bom/v1.2_BOM_LCSC.csv (resistors, capacitors, regulators, CAN chip, inductor, terminals, headers, standoffs) | 1 order | LCSC | yes | Quantities in that file are for all four boards and include minimum order quantities. |
+| PCB | Joint board PCB v1.3 (bare) | 4 layers, 1.6 mm, HASL, 52 x 60 mm, 0.3 mm drills | 4 (order 5) | JLCPCB, files in hardware/pcb/gerbers | yes | One design, built four times: Base, Shoulder L, Shoulder R, Elbow. |
+| PCB | LCSC parts for the 4 boards | 26 lines, see hardware/pcb/bom/v1.3_BOM_LCSC.csv (resistors, capacitors, regulators, CAN chip, inductor, terminals, headers, standoffs) | 1 order | LCSC | yes | Quantities in that file are for all four boards and include minimum order quantities. |
 | Modules | ESP32-C6 Super Mini | ESP32-C6FH4, 4 MB, USB-C; check the pin layout matches the design | 4 | AliExpress / Shopee / Lazada | yes | Plugs into JMC1 and JMC2 sockets. |
 | Modules | TMC2209 stepper driver module | BIGTREETECH V1.2 or MKS V2.0 only, StepStick footprint | 4 | AliExpress / Shopee / Lazada | yes | Other modules are not supported. UART mode is recommended. |
 | Modules | AS5600 magnetic encoder module | Bought with its header pins unsoldered: the pins are soldered to the back of the board first and the module is soldered onto them last | 4 | AliExpress / Shopee / Lazada | yes | The module goes on last (after every other part is soldered). |
@@ -19,7 +19,7 @@ This is the shopping list for one arm (four joint boards). The same list is in [
 | Motors and servos | MG996R servo | 180 degree, metal gear | 3 | AliExpress / Shopee / Lazada | yes | Elbow board only. Check the variant: MG995, MG996R, 180 or 360 degrees. |
 | Motors and servos | Motor lead | JST XH 2.54 mm 4-pin to the motor's 6-pin plug, about 10 cm | 4 | AliExpress | yes | The 4-pin XH end fits JDR3. |
 | Wire and power | Wire for 24 V | 16 AWG stranded, red and black, about 5 m of each | 2 rolls | AliExpress / local | yes | Silicone or PVC. One wire per terminal. |
-| Wire and power | Wire for CAN | 22 AWG, two colours, about 5 m of each, twisted by hand into a pair | 2 rolls | AliExpress / local | yes | 120 ohm termination is on the board. |
+| Wire and power | Wire for CAN | 22 AWG, two colours, about 5 m of each, twisted by hand into a pair | 2 rolls | AliExpress / local | yes | The 120 ohm termination is a resistor on the two end boards (Base and Elbow). |
 | Wire and power | Ferrules | For 16 AWG and 22 AWG wire, assorted kit | 1 kit | Local / AliExpress | no | One wire per terminal; the number needed is still to be counted. |
 | Wire and power | 24 V supply | Regulated 24 V DC, at least 6.5 A, no higher than about 26 V | 1 | Local | no | Not in the budget. See the power budget. |
 | Wire and power | Inline fuse and holder | Mini blade fuse holder with a 7.5 A blade fuse, in the 24 V (red) lead at the supply | 1 | AliExpress / local | yes | Required by the build guide. Blade fuses are fast-acting, rated 32 V DC. For the first bench test use a current-limited supply or a 5 A blade fuse. |
@@ -34,9 +34,9 @@ This is the shopping list for one arm (four joint boards). The same list is in [
 
 ## Notes
 
-- **LCSC parts.** The full list with LCSC part numbers is [`hardware/pcb/bom/v1.2_BOM_LCSC.csv`](../hardware/pcb/bom/v1.2_BOM_LCSC.csv). Quantities in that file are for all four boards. The LCSC cart for all four boards comes to about **US$51** (checked 2026-10-21), before shipping. That includes the **minimum order quantities**: many small parts are sold in packs, so you will have spares, and the 6.2 kΩ resistor was down to exactly its minimum in stock. See [order quantities and minimums](reference/v1.2_PCB_Design_Reference.md#order-quantities-and-minimums-lcsc-checked-2026-10-21).
-- **Parts not on LCSC.** Buy them from a local shop or a marketplace. More detail on each is in the "Not on LCSC" section of the [PCB design reference](reference/v1.2_PCB_Design_Reference.md).
-- **Motors.** Ordinary single-shaft 40 mm NEMA17 motors are used; the magnet goes on the open rear shaft end. This is not yet checked on a real motor (see the [design reference §6](reference/v1.2_PCB_Design_Reference.md)).
+- **LCSC parts.** The full list with LCSC part numbers is [`hardware/pcb/bom/v1.3_BOM_LCSC.csv`](../hardware/pcb/bom/v1.3_BOM_LCSC.csv). Quantities in that file are for all four boards. The LCSC cart for all four boards comes to about **US$51** (checked 2026-10-21), before shipping. That includes the **minimum order quantities**: many small parts are sold in packs, so you will have spares, and the 6.2 kΩ resistor was down to exactly its minimum in stock. See [order quantities and minimums](reference/v1.3_PCB_Design_Reference.md#order-quantities-and-minimums-lcsc-checked-2026-10-21).
+- **Parts not on LCSC.** Buy them from a local shop or a marketplace. More detail on each is in the "Not on LCSC" section of the [PCB design reference](reference/v1.3_PCB_Design_Reference.md).
+- **Motors.** Ordinary single-shaft 40 mm NEMA17 motors are used; the magnet goes on the open rear shaft end. This is not yet checked on a real motor (see the [design reference §6](reference/v1.3_PCB_Design_Reference.md)).
 - **Cost.** The cost of the whole arm, line by line, with low, average and high prices from a dated price survey, is in the [budget](reference/BUDGET.md). Power and wire sizing is in the [power budget](reference/POWER_BUDGET.md).
 
 ## Mechanical

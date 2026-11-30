@@ -49,7 +49,7 @@ Rules for keeping it honest:
 | Item | Qty | Low (S$ each) | Average (S$ each) | High (S$ each) | Cost at average (S$) | Status | Where to buy | Notes |
 |---|---|---|---|---|---|---|---|---|
 | Bare PCBs (JLCPCB, 4 layers, 1.6 mm, HASL) | 1 | 10.23 | 12.62 | 15.00 | 12.62 | `ESTIMATE` n=1 | [JLCPCB](https://jlcpcb.com/) | One order of 5 pcs. Low is the quote of US$8.00 (= S$10.23, 2026-10-21), possibly a first-order offer; high is your estimate; average is the middle of the two. |
-| LCSC parts for 4 boards | 1 | 65.00 | 65.00 | 65.00 | 65.00 | `FIXED` | [BOM](../../hardware/pcb/bom/v1.2_BOM_LCSC.csv) | US$50.85 (= S$65.00 at 1 US$ = S$1.2782), qty-1 prices including minimum order quantities, checked 2026-10-21. |
+| LCSC parts for 4 boards | 1 | 65.00 | 65.00 | 65.00 | 65.00 | `FIXED` | [BOM](../../hardware/pcb/bom/v1.3_BOM_LCSC.csv) | US$50.85 (= S$65.00 at 1 US$ = S$1.2782), qty-1 prices including minimum order quantities, checked 2026-10-21. |
 | **Subtotal** | | | | | **77.62** | | | Low 75.23, high 80.00 |
 
 ## 2. Modules and electronics that are not on LCSC
@@ -70,7 +70,7 @@ Rules for keeping it honest:
 
 | Item | Qty | Low (S$ each) | Average (S$ each) | High (S$ each) | Cost at average (S$) | Status | Where to buy | Notes |
 |---|---|---|---|---|---|---|---|---|
-| NEMA 17 stepper motor, 40 mm | 4 | 5.08 | 6.43 | 9.21 | 25.72 | `SURVEY` n=3 | [1](https://www.aliexpress.com/item/33023193026.html), [2](https://www.aliexpress.com/item/32869490787.html), [3](https://www.aliexpress.com/item/1005008459399126.html) | Single-shaft motors are fine: the magnet goes on the open rear shaft end (see the [design reference §6](v1.2_PCB_Design_Reference.md)). Not yet checked on a real motor. Torques are the sellers' claims. |
+| NEMA 17 stepper motor, 40 mm | 4 | 5.08 | 6.43 | 9.21 | 25.72 | `SURVEY` n=3 | [1](https://www.aliexpress.com/item/33023193026.html), [2](https://www.aliexpress.com/item/32869490787.html), [3](https://www.aliexpress.com/item/1005008459399126.html) | Single-shaft motors are fine: the magnet goes on the open rear shaft end (see the [design reference §6](v1.3_PCB_Design_Reference.md)). Not yet checked on a real motor. Torques are the sellers' claims. |
 | MG996R servo | 3 | 5.13 | 5.13 | 5.13 | 15.39 | `SURVEY` n=1 | [1](https://www.aliexpress.com/item/1005002990973782.html) | One sample and no list price shown, so low, average and high are the same. Check the variant (MG995, MG996R, 180 or 360 degrees). |
 | **Subtotal** | | | | | **41.11** | | | Low 35.71, high 52.23 |
 

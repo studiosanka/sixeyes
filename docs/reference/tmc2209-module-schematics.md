@@ -43,11 +43,11 @@ These are the two driver modules the SixEyes joint board supports. Everything be
 
 - **Header pins 4 and 5** are tied to the UART net (TX through 1 kΩ, RX direct). On the BIGTREETECH, bridging T1 connects the chosen pin to the chip. On the MKS, the direct pin carries the signal, and R8 sits in parallel with a wire, so it has no effect.
 - **CLK** is tied to GND on the PCB (the modules already pull it down).
-- **SPREAD** is not on the header. In the recommended UART mode, leave it at its default and choose the chopper mode in software. Only in the no-UART fallback does the builder set it on the module: move the T2 resistor to the VDD pad (BIGTREETECH) or fit R9 (MKS).
+- **SPREAD** is not on the header. Leave it at its default and choose the chopper mode in software (UART is required, so the module's SPREAD resistor is never changed).
 - **MS1, MS2** are driven by the ESP32. Only 1/8 (both low) and 1/16 (both high) are used, because every source agrees on those two.
-- **VREF** is wired from the module's top pad to an ADC pin so the firmware can check the pot setting.
+- **VREF and DIAG** are not wired. The current is set over UART, and StallGuard is polled over UART for homing only. Turn the module's pot to minimum.
 
-See the [PCB design reference §7](v1.2_PCB_Design_Reference.md) for the pin tables and the [build guide](../04-build-the-pcb.md) for the builder's steps.
+See the [PCB design reference §7](v1.3_PCB_Design_Reference.md) for the pin tables and the [build guide](../04-build-the-pcb.md) for the builder's steps.
 
 ## Other modules
 

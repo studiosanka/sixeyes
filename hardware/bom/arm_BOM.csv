@@ -1,6 +1,6 @@
 Group,Item,Specification,Qty_per_arm,Where_to_buy,In_budget,Notes
-PCB,Joint board PCB v1.2 (bare),"4 layers, 1.6 mm, HASL, 44.76 x 58.41 mm, 0.3 mm drills",4 (order 5),"JLCPCB, files in hardware/pcb/gerbers",yes,"One design, built four times: Base, Shoulder L, Shoulder R, Elbow."
-PCB,LCSC parts for the 4 boards,"26 lines, see hardware/pcb/bom/v1.2_BOM_LCSC.csv (resistors, capacitors, regulators, CAN chip, inductor, terminals, headers, standoffs)",1 order,LCSC,yes,Quantities in that file are for all four boards and include minimum order quantities.
+PCB,Joint board PCB v1.3 (bare),"4 layers, 1.6 mm, HASL, 52 x 60 mm, 0.3 mm drills",4 (order 5),"JLCPCB, files in hardware/pcb/gerbers",yes,"One design, built four times: Base, Shoulder L, Shoulder R, Elbow."
+PCB,LCSC parts for the 4 boards,"26 lines, see hardware/pcb/bom/v1.3_BOM_LCSC.csv (resistors, capacitors, regulators, CAN chip, inductor, terminals, headers, standoffs)",1 order,LCSC,yes,Quantities in that file are for all four boards and include minimum order quantities.
 ,,,,,,
 Modules,ESP32-C6 Super Mini,"ESP32-C6FH4, 4 MB, USB-C; check the pin layout matches the design",4,AliExpress / Shopee / Lazada,yes,Plugs into JMC1 and JMC2 sockets.
 Modules,TMC2209 stepper driver module,"BIGTREETECH V1.2 or MKS V2.0 only, StepStick footprint",4,AliExpress / Shopee / Lazada,yes,Other modules are not supported. UART mode is recommended.
@@ -13,7 +13,7 @@ Motors and servos,MG996R servo,"180 degree, metal gear",3,AliExpress / Shopee / 
 Motors and servos,Motor lead,"JST XH 2.54 mm 4-pin to the motor's 6-pin plug, about 10 cm",4,AliExpress,yes,The 4-pin XH end fits JDR3.
 ,,,,,,
 Wire and power,Wire for 24 V,"16 AWG stranded, red and black, about 5 m of each",2 rolls,AliExpress / local,yes,Silicone or PVC. One wire per terminal.
-Wire and power,Wire for CAN,"22 AWG, two colours, about 5 m of each, twisted by hand into a pair",2 rolls,AliExpress / local,yes,120 ohm termination is on the board.
+Wire and power,Wire for CAN,"22 AWG, two colours, about 5 m of each, twisted by hand into a pair",2 rolls,AliExpress / local,yes,The 120 ohm termination is a resistor on the two end boards (Base and Elbow).
 Wire and power,Ferrules,"For 16 AWG and 22 AWG wire, assorted kit",1 kit,Local / AliExpress,no,One wire per terminal; the number needed is still to be counted.
 Wire and power,24 V supply,"Regulated 24 V DC, at least 6.5 A, no higher than about 26 V",1,Local,no,Not in the budget. See the power budget.
 Wire and power,Inline fuse and holder,"Mini blade fuse holder with a 7.5 A blade fuse, in the 24 V (red) lead at the supply",1,AliExpress / local,yes,"Required by the build guide. Blade fuses are fast-acting, rated 32 V DC. For the first bench test use a current-limited supply or a 5 A blade fuse."

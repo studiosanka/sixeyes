@@ -6,7 +6,7 @@ SixEyes is an open-source 5-DOF arm plus a gripper, built from 3D-printed cycloi
 stepper motors and a hand-solderable PCB. The ~S$250 figure is the whole-arm build budget (prints,
 mechanics and electronics; power supply and computer excluded), and 500 g at 500 mm is the design target.
 
-> **Work in progress.** The board design and PCB layout (v1.2) are finished but not yet built or tested. The firmware builds
+> **Work in progress.** The board design and PCB layout (v1.3) are finished but not yet built or tested. The firmware builds
 > but has not run on hardware yet, and the printable parts and build guides are not published yet. Check the
 > [status](#status) before you buy anything.
 
@@ -14,7 +14,7 @@ mechanics and electronics; power supply and computer excluded), and 500 g at 500
 |:-:|:-:|
 | <img src="docs/images/joint-board-top-iso.png" alt="Joint board front on a NEMA 17 motor" width="100%"> | <img src="docs/images/joint-board-bottom-iso.png" alt="Joint board back on a NEMA 17 motor" width="100%"> |
 
-*3D render of the joint board on a NEMA 17 motor (the motor is drawn transparent). Left: the front. Right: the back, with the AS5600 encoder module and the four standoffs that carry the motor. The Super Mini and TMC2209 modules are not shown in their sockets.*
+*3D render of the joint board on a NEMA 17 motor (the motor is drawn transparent). Left: the front. Right: the back, with the AS5600 encoder module and the two standoffs that carry the motor. The Super Mini and TMC2209 modules are not shown in their sockets.*
 
 ## What you will build
 
@@ -65,8 +65,8 @@ work in progress and **none has run on a real arm yet**; each one's README has i
 ## Start here
 
 1. Read the [documentation index](docs/README.md) and follow the numbered guides.
-2. The parts list with LCSC part numbers is [`hardware/pcb/bom/v1.2_BOM_LCSC.csv`](hardware/pcb/bom/v1.2_BOM_LCSC.csv).
-3. The circuit and wiring are explained in the [PCB design reference](docs/reference/v1.2_PCB_Design_Reference.md).
+2. The parts list with LCSC part numbers is [`hardware/pcb/bom/v1.3_BOM_LCSC.csv`](hardware/pcb/bom/v1.3_BOM_LCSC.csv).
+3. The circuit and wiring are explained in the [PCB design reference](docs/reference/v1.3_PCB_Design_Reference.md).
 4. The S$250 claim is checked line by line in the [budget](docs/reference/BUDGET.md).
 
 ## Repository map
@@ -87,9 +87,9 @@ Earlier generations of the project (Alpha and Beta boards, experiments) are kept
 
 | Part | State |
 |---|---|
-| Board design v1.2 (circuit, parts list) | ✅ written |
-| KiCad schematic and PCB layout | ✅ v1.2 complete (checks clean, not yet built or tested) |
-| Manufacturing files (Gerbers) | ✅ v1.2 in [`hardware/pcb/gerbers/`](hardware/pcb/gerbers/) |
+| Board design v1.3 (circuit, parts list) | ✅ written |
+| KiCad schematic and PCB layout | ✅ v1.3 complete (checks clean, not yet built or tested) |
+| Manufacturing files (Gerbers) | ✅ v1.3 in [`hardware/pcb/gerbers/`](hardware/pcb/gerbers/) |
 | [Budget (S$250 claim)](docs/reference/BUDGET.md) | 🚧 being verified; S$186 priced at average survey prices, S$64 left for the mechanical parts |
 | Firmware (`firmware/joint_node`) | 🚧 builds for all four board roles, with the host link, Bluetooth, homing and motion slots; not yet run on hardware |
 | Host software (USB, phone, ROS 2, LeRobot) | 🚧 written in [separate repositories](#software-repositories); tested against practice arms only |

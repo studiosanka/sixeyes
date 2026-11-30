@@ -10,10 +10,10 @@ Read the safety rules in [Build the PCB](04-build-the-pcb.md) first. They apply 
 |:-:|:-:|
 | <img src="images/joint-board-top-iso.png" alt="Joint board front on a NEMA 17 motor" width="100%"> | <img src="images/joint-board-bottom-iso.png" alt="Joint board back on a NEMA 17 motor" width="100%"> |
 
-*3D renders of the joint board on a NEMA 17 motor (the motor is drawn transparent). Left: the front. Right: the back, with the AS5600 encoder module and the four standoffs that carry the motor. The Super Mini and TMC2209 modules are not shown in their sockets.*
+*3D renders of the joint board on a NEMA 17 motor (the motor is drawn transparent). Left: the front. Right: the back, with the AS5600 encoder module and the two standoffs that carry the motor. The Super Mini and TMC2209 modules are not shown in their sockets.*
 
-1. The board carries the motor on **two M3×8 brass standoffs on a diagonal**: the **top-right (SO2) and bottom-left (SO4)** circles in the KiCad view. The other two motor holes mount the motor to the cycloidal drive. Only the motor's front face is threaded, so the two PCB screws are **long screws that go all the way through the motor** (length not decided yet), with **0.5 mm washers** under the heads.
-2. The motor sits on top of the standoffs. Its rear face is about **9.5 mm** above the board. An ordinary single-shaft motor works: the magnet goes on the **rear shaft end**, which is visible through the opening in the back cover, so no dual-shaft motor is needed. How deep that shaft end sits sets the gap to the encoder chip (see the [design reference §6](reference/v1.2_PCB_Design_Reference.md)). These numbers are from the design and have **not been checked on a real motor yet**.
+1. The board carries the motor on **two M3×8 brass standoffs on a diagonal**: the **top-left (SO1) and bottom-right (SO3)** circles seen from the component side (top-right and bottom-left if you look at the board from the motor side). The other two motor holes mount the motor to the cycloidal drive. Only the motor's front face is threaded, so the two PCB screws are **long screws that go all the way through the motor** (length not decided yet), with **0.5 mm washers** under the heads.
+2. The motor sits on top of the standoffs. Its rear face is about **9.5 mm** above the board. An ordinary single-shaft motor works: the magnet goes on the **rear shaft end**, which is visible through the opening in the back cover, so no dual-shaft motor is needed. How deep that shaft end sits sets the gap to the encoder chip (see the [design reference §6](reference/v1.3_PCB_Design_Reference.md)). These numbers are from the design and have **not been checked on a real motor yet**.
 3. Fit the **magnet** (diametrically magnetised, about 6 × 2 to 3 mm) centred on the rear shaft end, **0.5 to 3 mm** from the AS5600 chip. The magnet's north and south must sit side by side across the chip, not top and bottom.
 
 ## 2. Connect the motor and wires
@@ -23,7 +23,7 @@ Read the safety rules in [Build the PCB](04-build-the-pcb.md) first. They apply 
 1. **Motor:** plug the motor lead into the JST connector **JDR3**. If the motor turns the wrong way later, that is fixed in software, not by re-wiring.
 2. **24 V in:** the **JPW1** screw terminal. Check the ⊖ and ⊕ marks before you wire it.
 3. **CAN:** the **JCN1 / JCN2** terminals, H to H and L to L along the chain.
-4. **Termination:** fit the jumper on **JCN3** on the **Base and Elbow boards only**, the two ends of the bus.
+4. **Termination:** nothing to fit here. The 120 Ω termination resistor **RCN1** is already soldered on the **Base and Elbow boards**, the two ends of the bus, and left empty on the shoulders. Check the right boards have it.
 5. **Fuse:** the inline fuse stays in the 24 V wire, always.
 
 ## 3. First tests
@@ -45,5 +45,5 @@ Read the safety rules in [Build the PCB](04-build-the-pcb.md) first. They apply 
 
 ## Related
 
-- [PCB design reference](reference/v1.2_PCB_Design_Reference.md)
+- [PCB design reference](reference/v1.3_PCB_Design_Reference.md)
 - [TMC2209 modules: what we tried and learned](reference/tmc2209-modules.md)

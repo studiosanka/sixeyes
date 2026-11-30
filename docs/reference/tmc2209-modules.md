@@ -5,7 +5,7 @@ A log of the work on the stepper driver modules, so the next person doesn't repe
 ## Where we ended up
 
 - The joint board supports **two modules only: BIGTREETECH TMC2209 V1.2 and MKS TMC2209 V2.0**. Their schematics were checked.
-- **UART mode is the recommended mode** (software current and step size, no pot to adjust, faults readable). The board still works **without UART** as a fallback: the firmware then drives the MS pins (1/8 or 1/16 microsteps) and refuses to enable the driver if the pot is set too high. The ADC and VREF wiring stay on the board for that fallback.
+- **UART mode is required** (software current and step size, no pot to adjust, faults readable). The module's VREF and DIAG pads are **not wired** to the board, so the firmware cannot read the pot and **refuses to enable the driver when UART does not answer**. (Earlier boards had a VREF-to-ADC check and a no-UART fallback; both were removed.) Turn the module's pot to minimum.
 - **UART has been confirmed once, on an unidentified "V985" module at VM 9 V** (see below), but **not** on a BIGTREETECH V1.2 or MKS V2.0, and not yet at 24 V.
 
 ## What we tested (breadboard, ESP32-S3 test rig)
