@@ -1,0 +1,5 @@
+part,specification,qty_per_drive,drives_per_arm,qty_per_arm,where_to_buy,notes
+Outer bearing,"ID60 x OD78 x H10",1,4,4,AliExpress / local,"Size from Chai. Drives per arm to be confirmed."
+Shaft bearing,"ID10 x OD16 x H5",2,4,8,AliExpress / local,"OD 16 mm to be confirmed: 10 x 16 x 5 is not a standard bearing size (10 x 19 x 5 is)."
+Pin bushing,"ID6 x OD8 x H5",4,4,16,AliExpress / local,"Plain sleeve or small bearing: to be confirmed."
+Threaded dowel pin,"M4x20, M3 thread",4,4,16,AliExpress / local,"Needs a listing link."

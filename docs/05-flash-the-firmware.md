@@ -1,6 +1,6 @@
 # 5. Flash the firmware
 
-**Status: draft.** The firmware builds for all four board roles, but it has **not been tested on a real SixEyes board yet**, and the motor movement and homing are written but have never run on a real motor (see [what works](#what-works-today)). Flashing and checking that the driver talks UART does work today.
+**Status: draft.** The firmware builds for all four board roles, but it has **not been tested on a real SixEyes board yet**, and the motor movement and homing are written but have never run on a real motor (see [what works](#what-works-today)). Flashing and checking that the driver answers does work today.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ The same firmware runs on every board. Each board needs the build for **its own 
 
    *Base board only:* its USB port also carries the computer link (a binary protocol). Text messages stop as soon as a host program (for example the bring-up tool) sends its first message, so use the monitor on its own to read the start-up messages.
 
-## Check that UART works (the important check)
+## Check that the driver answers (the important check)
 
 After a reset, the monitor must show the driver starting. **This is what you want to see:**
 
@@ -47,7 +47,7 @@ TMC2209Driver: initializing single-wire PDN_UART interface...
 **If you see this instead, stop:**
 
 ```
-  - WARNING: UART not answering. UART mode is the recommended mode.
+  ERROR: UART not answering. The driver will not be enabled.
 ```
 
 The board is not ready, and the motor must not be used. Switch off and check, in order:
@@ -58,7 +58,7 @@ The board is not ready, and the motor must not be used. Switch off and check, in
 
 ## What works today
 
-- The board starts, sets the driver to a safe **500 mA RMS** run current, and holds the motor **disabled** at boot.
+- The board starts, holds the motor **disabled** at boot.
 - It reads the AS5600 encoder.
 - The CAN safety logic and the E-stop path are written.
 

@@ -5,7 +5,7 @@ A log of the work on the stepper driver modules, so the next person doesn't repe
 ## Where we ended up
 
 - The joint board supports **two modules only: BIGTREETECH TMC2209 V1.2 and MKS TMC2209 V2.0**. Their schematics were checked.
-- **UART mode is required** (software current and step size, no pot to adjust, faults readable). The module's VREF and DIAG pads are **not wired** to the board, so the firmware cannot read the pot and **refuses to enable the driver when UART does not answer**. (Earlier boards had a VREF-to-ADC check and a no-UART fallback; both were removed.) Turn the module's pot to minimum.
+- The firmware **refuses to enable the driver when UART does not answer**.
 - **UART has been confirmed once, on an unidentified "V985" module at VM 9 V** (see below), but **not** on a BIGTREETECH V1.2 or MKS V2.0, and not yet at 24 V.
 
 ## What we tested (breadboard, ESP32-S3 test rig)
@@ -34,17 +34,15 @@ Not explained: earlier tests on the same pin were silent at 24 V. Possible cause
 
 - Smooth up to about 60 deg/s on the output shaft, then rough, then stopped at higher speed or acceleration.
 - **More current is not the fix.** The supply reading is not the motor current (the driver converts voltage into current), and torque falls with speed anyway.
-- Most likely cause: **stealthChop**, the quiet mode the module uses by default, has less torque at speed than spreadCycle. In standalone mode it is chosen by a module pad, not software. Other suspects: the real Vref (never measured), acceleration, and resonance near 300 rpm at the motor.
+- Most likely cause: **stealthChop**, the quiet mode the module uses by default, has less torque at speed than spreadCycle. In standalone mode it is chosen by a module pad, not software. Other suspects: acceleration, and resonance near 300 rpm at the motor.
 - **Fix to try:** bridge T2 toward VDD (BIGTREETECH) or fit R9 (MKS) for spreadCycle.
 
 ## A safety incident
 
-During an early test on a breadboard, the pot was raised in small steps and a module caught fire underneath. The cause was never confirmed. The most likely causes are a short or poor contact on the breadboard, a voltage spike on VM, or a shorted pot. This is why the build guide says: use an inline fuse, never use a breadboard for 24 V or motor wires, set Vref with a meter and start low, and never connect or disconnect the motor while powered.
+During an early test on a breadboard, a module caught fire underneath. The cause was never confirmed. The most likely causes are a short or poor contact on the breadboard, or a voltage spike on VM. This is why the build guide says: use an inline fuse, never use a breadboard for 24 V or motor wires, and never connect or disconnect the motor while powered.
 
 ## Facts worth keeping
 
-- **BIGTREETECH V1.1 manual (published by the maker, not one of our test modules):** UART is on header pin 4 at the factory. Vref range is 0.2 to 2.2 V, the factory setting is 1.2 V (about 0.9 A), and turning the pot **counter-clockwise raises** it. VM is 4.75 to 28 V.
-- **Current from Vref:** with 0.11 Ω sense resistors, `I_rms ≈ Vref ÷ 1.41`, and the chip's maximum is 1.77 A RMS. A small module without a heatsink cannot hold that. A generic 40 mm NEMA17 is usually rated about 1.5 A per phase (sellers disagree: check yours).
 - **Microstep pins disagree:** the Trinamic datasheet and BIGTREETECH's own tables (V1.1 and V1.2 even differ from each other) disagree on three of the four MS1/MS2 combinations. All sources agree that both pins low gives 1/8 and both high gives 1/16, so those are the only two we use.
 - **SPREAD:** in UART mode a high level on the SPREAD pin is believed to invert the register setting, so leave it at its default when using UART.
 - **ESP32-C6 pins:** GPIO5 and GPIO15 are strapping pins, but with the default eFuses the strap only affects SDIO timing (GPIO5) or JTAG source (GPIO15), so they are safe for UART TX and MS1. GPIO16 is the boot-log pin and can wiggle MS2 during boot while the driver is disabled.

@@ -23,10 +23,10 @@ Fasteners (electronics),Long M3 screws (length TBD; they go through the motor),H
 ,,,,,,
 Mechanical,3D-printed parts,"Arm, cycloidal drive, misc parts",TBD,Print yourself,TBD,According to print guide
 Mechanical,PETG filament,1 kg rolls,2 (to be confirmed from the slicer),Local / AliExpress,TBD,Check the real print mass.
-Mechanical,Outer Bearings,"ID60, OD78, H10",1 (per drive),AliExpress / local,TBD,Needs bearings.csv.
-Mechanical,Shaft Bearings,"ID10, 0D16, H5",2 (per drive),AliExpress / local,TBD,Needs bearings.csv.
-Mechanical,Pin Bushings,"ID6, OD8, H5",4 (per drive),AliExpress / local,TBD,Needs bearings.csv.
-Mechanical,Threaded Dowel Pins,M4x20 (Thread M3),4 (per drive),AliExpress / local,TBD,Needs bearings.csv.
+Mechanical,Outer Bearings,"ID60, OD78, H10",1 (per drive),AliExpress / local,TBD,See hardware/mechanical/bearings.csv.
+Mechanical,Shaft Bearings,"ID10, 0D16, H5",2 (per drive),AliExpress / local,TBD,See hardware/mechanical/bearings.csv.
+Mechanical,Pin Bushings,"ID6, OD8, H5",4 (per drive),AliExpress / local,TBD,See hardware/mechanical/bearings.csv.
+Mechanical,Threaded Dowel Pins,M4x20 (Thread M3),4 (per drive),AliExpress / local,TBD,See hardware/mechanical/bearings.csv.
 Mechanical,Heat-set inserts,"M3, length to be decided",TBD,AliExpress / local,TBD,Needs inserts.csv.
 Mechanical,"Screws, nuts and washers",For the gearboxes and the arm structure,TBD,AliExpress / local,TBD,Needs fasteners.csv.
-Mechanical,Other,"Grease, dowel pins, tape",TBD,Local,TBD,
+Mechanical,Other,"Grease, tape",TBD,Local,TBD,

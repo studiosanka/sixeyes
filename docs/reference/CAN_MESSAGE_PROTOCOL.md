@@ -73,7 +73,7 @@ Every node — including the one that raised it — treats *receipt* of this fra
 
 ### 4.3a Stall Detection Strategy
 
-**Decision**: StallGuard (TMC2209 sensorless stall detection, DIAG pin) is used for **homing only** — sensorless zero-finding at boot/home request, same role it played in legacy firmware. It is not used for runtime fault detection.
+**Decision**: StallGuard (TMC2209 sensorless stall detection, read over UART) is used for **homing only** — sensorless zero-finding at boot/home request. It is not used for runtime fault detection.
 
 **Runtime stall/fault detection** is encoder-vs-command divergence: each node compares its AS5600 encoder position against the last commanded `MOTOR_TARGET` and flags `stall_detected` in `NODE_STATUS` when divergence exceeds a threshold (threshold value TBD during bench tuning — not a protocol-level concern). This is strictly more informative than StallGuard alone, since it also catches slow drift and mechanical slip that never crosses StallGuard's stall threshold, not just hard stalls.
 

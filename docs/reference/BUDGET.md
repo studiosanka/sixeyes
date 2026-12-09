@@ -81,10 +81,13 @@ The full lists will live in [`hardware/mechanical/`](../../hardware/mechanical/)
 | Group | Detail list | Cost (S$) | Status | Notes |
 |---|---|---|---|---|
 | PETG filament | 2 rolls (1 kg each), colour TBD | TBD | `TBD` | Check the real print mass from the slicer for all parts (including supports and failed prints) and write it here. |
-| Bearings | `bearings.csv` (not written yet) | TBD | `TBD` | Type, size, qty per gearbox, qty in total. |
+| Outer bearings, ID60 x OD78 x H10 | 4 (1 per drive) | TBD | `TBD` | Sizes and counts from [`bearings.csv`](../../hardware/mechanical/bearings.csv). Assumes 4 drives; to be confirmed. |
+| Shaft bearings, ID10 x OD16 x H5 | 8 (2 per drive) | TBD | `TBD` | The OD (16 mm) is to be confirmed: 10 x 16 x 5 is not a standard bearing size. |
+| Pin bushings, ID6 x OD8 x H5 | 16 (4 per drive) | TBD | `TBD` | Plain sleeve or bearing: to be confirmed, the price differs. |
+| Threaded dowel pins, M4x20 (M3 thread) | 16 (4 per drive) | TBD | `TBD` | Needs a listing link. |
 | Heat-set inserts | `inserts.csv` (not written yet) | TBD | `TBD` | M3 length and qty. |
-| Screws, nuts, washers | `fasteners.csv` (not written yet) | TBD | `TBD` | Includes the M3x14 screws for the motor standoffs. |
-| Other (grease, dowel pins, tape) | | TBD | `TBD` | |
+| Screws, nuts, washers | `fasteners.csv` (not written yet) | TBD | `TBD` | Includes the 8 long M3 screws that hold the motors on the standoffs (length not decided yet). |
+| Other (grease, tape) | | TBD | `TBD` | |
 | **Subtotal** | | **TBD** | | |
 
 ## Summary
@@ -94,8 +97,8 @@ The full lists will live in [`hardware/mechanical/`](../../hardware/mechanical/)
 | 1. PCB and board parts | 75.23 | **77.62** | 80.00 | 0 |
 | 2. Modules and electronics | 63.42 | **67.66** | 106.83 | 0 |
 | 3. Motors and servos | 35.71 | **41.11** | 52.23 | 0 |
-| 4. Mechanical parts | not priced | **not priced** | not priced | 5 |
-| **Total priced so far** | **174.36** | **186.39** | **239.06** | **5** |
+| 4. Mechanical parts | not priced | **not priced** | not priced | 8 |
+| **Total priced so far** | **174.36** | **186.39** | **239.06** | **8** |
 | **Claim** | 250.00 | 250.00 | 250.00 | |
 | **Left for the mechanical parts** | **75.64** | **63.61** | **10.94** | |
 
@@ -113,3 +116,4 @@ One thing makes the average total optimistic: several lines (AS5600, magnets, mo
 | 2026-10-27 | 24 V power wire changed from 14 AWG to 16 AWG and priced from a listing (red and black, 5 m each, S$4.53 each). |
 | 2026-10-27 | CAN wire priced from a listing (2 x 5 m, 22 AWG, S$2.66 each). |
 | 2026-10-27 | Price survey added ([price-survey.csv](price-survey.csv)). The budget now uses the average survey price, shows the low and high ranges, and links to the AliExpress listings. |
+| 2026-11-30 | Split the bearings line into the four parts Chai added to the arm BOM (outer bearings, shaft bearings, pin bushings, threaded dowel pins), with counts for 4 drives. Dowel pins removed from "Other". Still unpriced: the TBD lines went from 5 to 8 because the list is now itemised. |

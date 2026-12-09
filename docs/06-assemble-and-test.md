@@ -31,7 +31,6 @@ Read the safety rules in [Build the PCB](04-build-the-pcb.md) first. They apply 
 1. **USB only first.** Plug in USB without the 24 V supply. The board must start and print the boot messages.
 2. **Then power** with the fuse in and, if you have one, a bench supply limited to **0.5 A**. Flash and check **"TMC2209 on UART: ok"** (see [Flash the firmware](05-flash-the-firmware.md)). The driver needs the 24 V (VM) to answer.
 3. **Check the encoder:** the firmware reads the AS5600. Turning the motor shaft by hand should change the reading. This depends on the magnet being the right distance.
-4. **Run current:** it starts at **500 mA RMS**. Never raise it above your motor's rated current (a generic 40 mm NEMA17 is about 1.5 A). Raise it in small steps and check the driver stays cool.
 
 ## 4. Moving the motor
 

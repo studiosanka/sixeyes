@@ -24,8 +24,6 @@ These are the two driver modules the SixEyes joint board supports. Everything be
 | EN | pulled up to the logic supply through 20 kΩ |
 | MS1, MS2, STEP, DIR | wired straight to the chip |
 | PDN_UART and CLK | each pulled to GND through 20 kΩ on the module |
-| VREF | 5 V through 20 kΩ, then a 20 kΩ trim pot to ground, wiper to the chip's VREF (0 to 2.5 V; on the BIGTREETECH the wiper goes through a solder jumper R8) |
-| Top pads | VREF, DIAG and INDEX are single pads, **not** on the 2×8 header (BIGTREETECH: J1, J2, J5. MKS: JP5, JP4, JP3) |
 
 ## What is different
 
@@ -35,7 +33,6 @@ These are the two driver modules the SixEyes joint board supports. Everything be
 | **SPREAD pin (chopper mode)** | 3-pad jumper **T2**: GND side = stealthChop, VDD side = spreadCycle. A 0 Ω resistor appears to be fitted already, so for spreadCycle move it to the VDD pad; leaving it on GND and also joining VDD shorts the logic supply. | Only a pad for a pull-up resistor (**R9**, marked NC) to +5 V. Fit it for spreadCycle; empty = stealthChop. |
 | **CLK header pin** | Straight to the chip's CLK. | Through a DNP resistor (**R5**) to the chip's CLK, so the header pin does nothing until it is fitted. |
 | **Microstep table printed on the sheet** | MS1/MS2: 0,0 = 1/8; 0,1 = 1/2; 1,0 = 1/4; 1,1 = 1/16 (the V1.1 sheet swaps the middle two rows) | none printed |
-| **Pot direction** | counter-clockwise raises Vref (V1.1 manual); Vref range 0.2 to 2.2 V | not stated in the schematic |
 
 **Reading the MKS drawing.** The labels overlap near the PDN and CLK resistors, so this is the one place I could be wrong. I read the header pin listed as pin 5 on the JP1 symbol (4th from EN) as the direct one, and pin 4 (5th from EN) as the one through R8. An earlier note had it the other way round. The SixEyes design does not depend on it, because it ties both header pins to the same net.
 
@@ -43,9 +40,8 @@ These are the two driver modules the SixEyes joint board supports. Everything be
 
 - **Header pins 4 and 5** are tied to the UART net (TX through 1 kΩ, RX direct). On the BIGTREETECH, bridging T1 connects the chosen pin to the chip. On the MKS, the direct pin carries the signal, and R8 sits in parallel with a wire, so it has no effect.
 - **CLK** is tied to GND on the PCB (the modules already pull it down).
-- **SPREAD** is not on the header. Leave it at its default and choose the chopper mode in software (UART is required, so the module's SPREAD resistor is never changed).
+- **SPREAD** is not on the header. Leave it at its default and choose the chopper mode in software (the module's SPREAD resistor is never changed).
 - **MS1, MS2** are driven by the ESP32. Only 1/8 (both low) and 1/16 (both high) are used, because every source agrees on those two.
-- **VREF and DIAG** are not wired. The current is set over UART, and StallGuard is polled over UART for homing only. Turn the module's pot to minimum.
 
 See the [PCB design reference §7](v1.3_PCB_Design_Reference.md) for the pin tables and the [build guide](../04-build-the-pcb.md) for the builder's steps.
 
