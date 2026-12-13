@@ -24,12 +24,12 @@ Read the safety rules in [Build the PCB](04-build-the-pcb.md) first. They apply 
 2. **24 V in:** the **JPW1** screw terminal. Check the ⊖ and ⊕ marks before you wire it.
 3. **CAN:** the **JCN1 / JCN2** terminals, H to H and L to L along the chain.
 4. **Termination:** nothing to fit here. The 120 Ω termination resistor **RCN1** is already soldered on the **Base and Elbow boards**, the two ends of the bus, and left empty on the shoulders. Check the right boards have it.
-5. **Fuse:** the inline fuse stays in the 24 V wire, always.
+5. **Protection:** on the bench, a supply with its current limit set (1 A for the first tests). The arm's own supply has no limit, so the inline fuse stays in its 24 V wire, always.
 
 ## 3. First tests
 
 1. **USB only first.** Plug in USB without the 24 V supply. The board must start and print the boot messages.
-2. **Then power** with the fuse in and, if you have one, a bench supply limited to **0.5 A**. Flash and check **"TMC2209 on UART: ok"** (see [Flash the firmware](05-flash-the-firmware.md)). The driver needs the 24 V (VM) to answer.
+2. **Then power** from a bench supply with the current limit set to **1 A** (or with the inline fuse in, if your supply has no limit). Flash and check **"TMC2209 on UART: ok"** (see [Flash the firmware](05-flash-the-firmware.md)). The driver needs the 24 V (VM) to answer.
 3. **Check the encoder:** the firmware reads the AS5600. Turning the motor shaft by hand should change the reading. This depends on the magnet being the right distance.
 
 ## 4. Moving the motor

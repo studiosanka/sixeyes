@@ -11,7 +11,7 @@ Every step starts with a table of the parts it needs, and each photo has its ins
 - **The iron is very hot.** Never touch the metal tip. Put it back in its stand every time. Unplug it when you finish.
 - **Wash your hands** after soldering, and don't eat or drink while you work.
 - **Tie back long hair** and keep wires and sleeves away from the iron.
-- **Never power the board without an inline fuse** in the 24 V wire. A backwards supply or a short can start a fire without one.
+- **Never power the board without a current limit or a fuse.** On the bench, use a supply with the **current limit set to 1 A** (set it before you connect the board). If your supply has no current limit, put an inline **3 A slow-blow fuse** in the 24 V wire instead. A backwards supply or a short can start a fire without one of these. The arm's own power supply has no current limit, so it always needs an inline fuse.
 - **Never plug or unplug the motor, or any module, while the power is on.**
 - **Capacitors hold charge.** After power off, wait 30 seconds before you touch the board.
 - **Never use a breadboard** for 24 V or motor wires. Use screw terminals or soldered joints.
@@ -25,7 +25,7 @@ Every step starts with a table of the parts it needs, and each photo has its ins
 | Soldering iron with a fine tip and a stand, solder | Every joint |
 | Tweezers, flush cutters | Holding small parts, trimming legs |
 | Multimeter, magnifying glass, safety glasses | Checks and safety |
-| Inline fuse holder and a **3 A slow-blow fuse** | First bench test. A bench supply with a current limit is a bonus |
+| Bench supply with a current limit, set to **24 V and 1 A** | First power-up. **No current limit on your supply?** Use an inline fuse holder and a **3 A slow-blow fuse** in the 24 V wire instead |
 | The board and the parts in the [bill of materials](../hardware/pcb/bom/v1.3_BOM_LCSC.csv) | The [schematic](../hardware/pcb/drawings/SXE-PCB-v1.3-SCH.pdf) and the silkscreen show where everything goes |
 | **One supported driver module: BIGTREETECH TMC2209 V1.2 or MKS TMC2209 V2.0** | Other modules are not supported |
 
@@ -63,7 +63,7 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 | Ref | Part | Value | Qty | Watch out |
 |---|---|---|:-:|---|
-| (encoder pins) | Male header pins for the AS5600 module | 1×3 row and 1×4 row | 1 + 1 | Pins only, not the module |
+| (encoder pins) | Male header pins for the AS5600 module | 1×3 row and 1×4 row | 1 + 1 | Pins only, not the module. **Long end through the board** |
 
 **The male header pins for the AS5600 encoder module: the pins only, not the module.** Follow the photos below.
 
@@ -73,8 +73,8 @@ Turn the board over. Follow the **back silkscreen** exactly.
 |:-:|---|
 | <img src="images/assembly/s2-encoder-module.jpg" alt="The AS5600 encoder module with its header pins" width="260"> | **Find the pins.** The AS5600 module comes with a strip of header pins, **not soldered**. |
 | <img src="images/assembly/s2-cut-pins.jpg" alt="Cutting the 7-pin strip into a 3-pin and a 4-pin row" width="260"> | **Cut the strip.** Cut the 7-pin strip into a **3-pin** row and a **4-pin** row. These go into the two slotted hole rows marked on the back silkscreen. |
-| <img src="images/assembly/s2-tape-pins.jpg" alt="Taping the 3-pin and 4-pin rows in place" width="260"> | **Tape the rows** in their slotted holes so they stay straight. |
-| <img src="images/assembly/s2-flip-solder-1.jpg" alt="Flip the board and solder the header pins" width="260"> | **Flip the board and solder the pins.** Solder one pin of each row, check, then do the rest. |
+| <img src="images/assembly/s2-tape-pins.jpg" alt="Taping the 3-pin and 4-pin rows in place" width="260"> | **Tape the rows** in their slotted holes so they stay straight.<br>**Which way round:** each pin has a **long end and a short end**. Push the pins in from the **back**, so the **long end goes through the board and comes out on the front**, and the **short end stays on the back**. The module goes on the short ends later. This way the soldered pins do not stick out past the module, where they could touch the motor and short. |
+| <img src="images/assembly/s2-flip-solder-1.jpg" alt="Flip the board and solder the header pins" width="260"> | **Flip the board and solder the pins** from the front, on the **long ends**. Solder one pin of each row, check, then do the rest. |
 | <img src="images/assembly/s2-flip-solder-2.jpg" alt="Header pins soldered, seen from the front" width="260"> | **Pins soldered.** Check they are **straight and square** to the board. A tilted row means a tilted module later, and the distance between the sensor chip and the motor magnet depends on it. |
 
 ## Step 3: the front side, small to tall
@@ -174,10 +174,11 @@ Turn the board over and solder the module onto the header pins you fitted in Ste
 
 - Match the module to the silkscreen outline, with its pads on the right pins and the right way round.
 - Keep it **flat and square** to the board while you solder one pin, then check, then do the rest. Don't bend the module after it is soldered.
-- The pins stick out toward the motor, so keep that area clear.
+- The module goes on the **short ends** of the pins. Solder them so **nothing sticks out past the module** toward the motor: a pin that pokes out can touch the motor and short.
 
 | Photo | What it should look like |
 |:-:|---|
+| <img src="images/assembly/s3-encoder-soldered.jpg" alt="The AS5600 module soldered onto the back of the board" width="260"> | **The AS5600 module soldered on**, seen from the back. It sits **flat and square** inside the outlined square on the silkscreen, with its pads on every pin. |
 | <img src="images/assembly/elbow-board-finished.jpg" alt="A finished Elbow board" width="260"> | **A finished Elbow board:** RCN1 (120 Ω) fitted, and only one input connector pair. |
 
 ## Step 4: double-check everything
@@ -192,7 +193,7 @@ Do this before any power. Use the magnifying glass.
 - [ ] Every electrolytic capacitor stripe matches the silkscreen
 - [ ] Every diode stripe matches the silkscreen (D1, DBK1, DPW1)
 - [ ] The UCN1 notch matches pin 1 on the silkscreen
-- [ ] The encoder header pins are straight, and the AS5600 module is flat, square, and soldered on every pin (back side)
+- [ ] The encoder header pins are straight, the long ends came through to the front, and the AS5600 module is flat, square, and soldered on every pin (back side)
 - [ ] CDR1 is the 100 µF 50 V part, stripe on the marked side, sitting upright beside the driver module
 - [ ] The metal tab of ULD1 and UBK1 is on the marked side
 - [ ] JDR3 and the screw terminals face the board edge
@@ -213,16 +214,24 @@ Do this before any power. Use the magnifying glass.
 3. **CDR1 sits beside the driver module.** With the module seated, check that the module and its pins do not touch the capacitor.
 4. Do **not** connect the motor yet.
 
+| Photo | What it should look like |
+|:-:|---|
+| <img src="images/assembly/s5-modules-installed.jpg" alt="Super Mini and driver module installed on the board" width="260"> | **Both modules seated.** The driver module (with its heatsink) and the Super Mini sit flat in their sockets, with the USB-C end toward the board edge, and the driver clear of CDR1. |
+
 ## Step 6: first power-up and checks
 
 | You need | |
 |---|---|
-| Inline fuse holder and a 3 A slow-blow fuse | In the 24 V wire |
-| Bench supply, 24 V, current limit 0.5 A | Or ask your mentor for help |
+| Bench supply with a current limit, set to 24 V and 1 A | Or ask your mentor for help |
+| Inline fuse holder and a 3 A slow-blow fuse | Only if your supply has no current limit |
 | Multimeter | Voltage checks |
 
-1. **Fit the inline fuse** in the 24 V wire. Set your bench supply to 24 V and a current limit of **0.5 A**, or ask your mentor for help.
-2. Check the polarity of the supply wires, then connect them to JPW1. Switch on.
+| Photo | What it should look like |
+|:-:|---|
+| <img src="images/assembly/s6-power-supply-settings.jpg" alt="Bench supply set to 24.00 V and 1.000 A with the output off" width="200"> | **Supply settings before you switch on:** the voltage reads **24.00 V** and the current limit **1.000 A**, with the output **OFF**. Set both with the output off, then connect the board. |
+
+1. **Set the supply before you connect the board:** 24 V and a current limit of **1 A**, or ask your mentor for help. (If your supply has no current limit, fit the inline 3 A slow-blow fuse in the 24 V wire instead.)
+2. Check the polarity of the supply wires, then connect them to JPW1. Switch on. **If the supply goes into current limit** (it shows CC, or the voltage drops), switch off and look for the fault.
 3. **Measure with the multimeter** (red probe on the point, black on GND). Switch off if anything is far off.
    - 24 V at JPW1 (the supply voltage)
    - about 6.4 V at the buck output (near COUT1)
