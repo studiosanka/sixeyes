@@ -18,6 +18,10 @@ Every step starts with a table of the parts it needs, and each photo has its ins
 - **Smell, smoke or a very hot part? Switch off at the power supply first**, then look.
 - **Ask a mentor to watch your first power-up.**
 
+| Photo | What it shows |
+|:-:|---|
+| <img src="images/assembly/workspace.jpg" alt="A soldering bench with a fume extractor, soldering station and parts in ESD bags" width="320"> | **A typical bench:** a fume extractor pointed at the work, a temperature-controlled soldering station with a tip cleaner, solder, and the parts kept in their ESD bags. |
+
 ## What you need
 
 | Tool or part | What for |
@@ -47,9 +51,9 @@ Every step starts with a table of the parts it needs, and each photo has its ins
 
 It is the only surface-mount part, and it needs space, so it goes **first**.
 
-| Ref | Part | Value | Qty |
-|---|---|---|:-:|
-| L1 / LBK1 | Inductor, surface mount (SMD) | 22 µH | 1 |
+| Ref | Part | Value | Qty | Done |
+|---|---|---|:-:|:-:|
+| L1 / LBK1 | Inductor, surface mount (SMD) | 22 µH | 1 | ☐ |
 
 | Photo | What to do |
 |:-:|---|
@@ -61,9 +65,9 @@ It is the only surface-mount part, and it needs space, so it goes **first**.
 
 Turn the board over. Follow the **back silkscreen** exactly.
 
-| Ref | Part | Value | Qty | Watch out |
-|---|---|---|:-:|---|
-| (encoder pins) | Male header pins for the AS5600 module | 1×3 row and 1×4 row | 1 + 1 | Pins only, not the module. **Long end through the board** |
+| Ref | Part | Value | Qty | Watch out | Done |
+|---|---|---|:-:|---|:-:|
+| (encoder pins) | Male header pins for the AS5600 module | 1×3 row and 1×4 row | 1 + 1 | Pins only, not the module. **Long end through the board** | ☐ |
 
 **The male header pins for the AS5600 encoder module: the pins only, not the module.** Follow the photos below.
 
@@ -79,24 +83,24 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 ## Step 3: the front side, small to tall
 
-**Everything in this step goes on the front side.** Work in this order. Tick each group when it is done.
+**Everything in this step goes on the front side.** Work in this order. **Tick the box in the Done column** of each table when the part is soldered.
 
 ### Item 1: small parts (resistors, diodes, small capacitors, CAN chip)
 
-| Ref | Part | Value | Qty | Watch out |
-|---|---|---|:-:|---|
-| R1 | Resistor | 1.5 kΩ | 1 | |
-| R2 | Resistor | 6.2 kΩ | 1 | |
-| R3 | Resistor | 1 kΩ | 1 | |
-| R4 | Resistor | 10 kΩ | 1 | |
-| RSV1, RSV2, RSV3 | Resistor | 1 kΩ | 3 | **Elbow only** |
-| RCN1 | Resistor (CAN termination) | 120 Ω | 1 | **Base and Elbow only** |
-| D1 | Diode (1N5819) | | 1 | **Stripe matches the silkscreen** |
-| DPW1 | TVS diode (P6KE30A) | | 1 | **Stripe matches the silkscreen** |
-| C1, C2, CC1 | Capacitor | 1 µF | 3 | No polarity |
-| CCN1, CCN2, CIN_LD1 | Capacitor | 100 nF | 3 | No polarity |
-| CF1 | Capacitor | 33 nF | 1 | No polarity |
-| UCN1 | CAN chip (MCP2562) | | 1 | **Notch or dot is pin 1** |
+| Ref | Part | Value | Qty | Watch out | Done |
+|---|---|---|:-:|---|:-:|
+| R1 | Resistor | 1.5 kΩ | 1 | | ☐ |
+| R2 | Resistor | 6.2 kΩ | 1 | | ☐ |
+| R3 | Resistor | 1 kΩ | 1 | | ☐ |
+| R4 | Resistor | 10 kΩ | 1 | | ☐ |
+| RSV1, RSV2, RSV3 | Resistor | 1 kΩ | 3 | **Elbow only** | ☐ |
+| RCN1 | Resistor (CAN termination) | 120 Ω | 1 | **Base and Elbow only** | ☐ |
+| D1 | Diode (1N5819) | | 1 | **Stripe matches the silkscreen** | ☐ |
+| DPW1 | TVS diode (P6KE30A) | | 1 | **Stripe matches the silkscreen** | ☐ |
+| C1, C2, CC1 | Capacitor | 1 µF | 3 | No polarity | ☐ |
+| CCN1, CCN2, CIN_LD1 | Capacitor | 100 nF | 3 | No polarity | ☐ |
+| CF1 | Capacitor | 33 nF | 1 | No polarity | ☐ |
+| UCN1 | CAN chip (MCP2562) | | 1 | **Notch or dot is pin 1** | ☐ |
 
 - **Resistors:** use the multimeter if you can't read the colours. RSV1 to RSV3 (the servo signal resistors) are fitted on the **Elbow only**.
 - **The TVS diode DPW1 (P6KE30A):** **the stripe on the part must match the stripe on the silkscreen.** It protects the 24 V input, so a backwards one will not protect anything.
@@ -114,11 +118,11 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 ### Item 2: the larger parts (buck converter, LDO, big diode)
 
-| Ref | Part | Value | Qty | Watch out |
-|---|---|---|:-:|---|
-| UBK1 | Buck converter (XL4016E1) | | 1 | **Tab on the marked side.** The tab is a live switching node: **never connect its heatsink to ground** |
-| ULD1 | 5 V regulator (LM2940) | | 1 | **Tab on the marked side** |
-| DBK1 | Big diode (MBR1060) | | 1 | **Stripe matches the silkscreen** |
+| Ref | Part | Value | Qty | Watch out | Done |
+|---|---|---|:-:|---|:-:|
+| UBK1 | Buck converter (XL4016E1) | | 1 | **Tab on the marked side.** The tab is a live switching node: **never connect its heatsink to ground** | ☐ |
+| ULD1 | 5 V regulator (LM2940) | | 1 | **Tab on the marked side** | ☐ |
+| DBK1 | Big diode (MBR1060) | | 1 | **Stripe matches the silkscreen** | ☐ |
 
 | Photo | What to do |
 |:-:|---|
@@ -126,12 +130,12 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 ### Item 3: electrolytic capacitors
 
-| Ref | Value | Qty | Watch out |
-|---|---|:-:|---|
-| COUT_LD1 | 47 µF 25 V | 1 | **Stripe = minus side** |
-| CDR1 | 100 µF 50 V | 1 | **Stripe = minus side.** Sits **beside the driver module**, not under it |
-| COUT1 | 1000 µF 16 V | 1 | **Stripe = minus side** |
-| CIN1 | 470 µF 50 V | 1 | **Stripe = minus side** |
+| Ref | Value | Qty | Watch out | Done |
+|---|---|:-:|---|:-:|
+| COUT_LD1 | 47 µF 25 V | 1 | **Stripe = minus side** | ☐ |
+| CDR1 | 100 µF 50 V | 1 | **Stripe = minus side.** Sits **beside the driver module**, not under it | ☐ |
+| COUT1 | 1000 µF 16 V | 1 | **Stripe = minus side** | ☐ |
+| CIN1 | 470 µF 50 V | 1 | **Stripe = minus side** | ☐ |
 
 | Photo | What to do |
 |:-:|---|
@@ -139,11 +143,11 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 ### Item 4: headers and sockets
 
-| Ref | Part | Cut to | Qty | Watch out |
-|---|---|---|:-:|---|
-| JMC1, JMC2 | Female header (the Super Mini sockets) | 10 pins | 2 | |
-| JDR1, JDR2 | Female header (the driver module sockets) | 8 pins | 2 | |
-| J1, J2, J3 | Male header (servo) | 3 pins | 3 | **Elbow only** |
+| Ref | Part | Cut to | Qty | Watch out | Done |
+|---|---|---|:-:|---|:-:|
+| JMC1, JMC2 | Female header (the Super Mini sockets) | 10 pins | 2 | | ☐ |
+| JDR1, JDR2 | Female header (the driver module sockets) | 8 pins | 2 | | ☐ |
+| J1, J2, J3 | Male header (servo) | 3 pins | 3 | **Elbow only** | ☐ |
 
 **Tip:** plug the sockets onto the module first and solder them with the module in place, so they stay parallel.
 
@@ -156,19 +160,19 @@ Turn the board over. Follow the **back silkscreen** exactly.
 
 ### Item 5: terminals
 
-| Ref | Part | Qty | Watch out |
-|---|---|:-:|---|
-| JPW1, JPW2 | Screw terminal, power (⊖ and ⊕) | 2 | Wire openings face the board edge |
-| JCN1, JCN2 | Screw terminal, CAN (H and L, also CANH, CANL) | 2 | Wire openings face the board edge |
-| JDR3 | JST motor connector | 1 | Opening faces the edge |
+| Ref | Part | Qty | Watch out | Done |
+|---|---|:-:|---|:-:|
+| JPW1, JPW2 | Screw terminal, power (⊖ and ⊕) | 2 | Wire openings face the board edge | ☐ |
+| JCN1, JCN2 | Screw terminal, CAN (H and L, also CANH, CANL) | 2 | Wire openings face the board edge | ☐ |
+| JDR3 | JST motor connector | 1 | Opening faces the edge | ☐ |
 
 The silkscreen labels each terminal: ⊖ and ⊕ on JPW1/JPW2, H and L (also CANH, CANL) on JCN1/JCN2, +24V and GND at the board edge. Check them before wiring.
 
 ### Item 6: last of all, the AS5600 encoder module
 
-| Ref | Part | Qty | Watch out |
-|---|---|:-:|---|
-| U1 | AS5600 encoder module (soldered onto the pins from Step 2) | 1 | Flat, square, right way round |
+| Ref | Part | Qty | Watch out | Done |
+|---|---|:-:|---|:-:|
+| U1 | AS5600 encoder module (soldered onto the pins from Step 2) | 1 | Flat, square, right way round | ☐ |
 
 Turn the board over and solder the module onto the header pins you fitted in Step 2.
 
