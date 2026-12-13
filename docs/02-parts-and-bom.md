@@ -14,19 +14,24 @@ You need **4 boards** (Base, Shoulder L, Shoulder R, Elbow). The same board is b
 
 | Setting | Value |
 |---|---|
+| Base material | FR-4 |
 | Layers | 4 |
+| Dimensions | 52 x 60 mm (read from the files) |
 | Quantity | 5 |
+| Delivery format | Single PCB |
 | Thickness | 1.6 mm, default stackup |
-| Surface finish | HASL |
+| Colour | Green (any colour works) |
+| Surface finish | HASL (with lead) |
 | Impedance control | none |
 | Smallest drill | 0.3 mm |
 
-<!-- TODO: add the JLCPCB order screen screenshot here (images/jlcpcb-order.png) -->
-*Screenshot of the JLCPCB order screen: to be added.*
+<img src="images/jlcpcb-order.png" alt="The JLCPCB order screen with the settings above" width="700">
+
+*The JLCPCB order screen with these settings. The detected size is 60 x 52 mm, and the board price is shown on the right.*
 
 4. Check the preview shows the board and the holes, then place the order.
 
-**Expect to pay about S$10 to S$15** for the 5 boards, plus shipping. JLCPCB prices change, and the v1.3 board is 52 x 60 mm, so the order page is the real quote.
+**Expect to pay about US$8 (around S$10 to S$15) for the 5 boards.** **Shipping costs more than the boards:** our quote was about US$25 for UPS Express, so check the cheaper shipping options at checkout. JLCPCB prices change, so the order page is the real quote.
 
 ## Step 2: order the electronic parts (LCSC)
 
@@ -34,8 +39,24 @@ Resistors, capacitors, regulators, the CAN chip, the inductor, terminals, header
 
 1. Make an account on [LCSC](https://www.lcsc.com).
 2. Use the **BOM tool** on LCSC to upload the CSV. It matches the LCSC part numbers (the `C...` codes) and fills the cart.
-3. **Expect to pay about S$65 (US$51)** for all four boards, before shipping. Many small parts are sold in packs, so you get spares.
-4. Check that every line is in stock before you pay. Some parts have run low before (the 6.2 kΩ resistor, the MCP2562).
+
+<img src="images/lcsc-bom-upload.png" alt="The LCSC home page with the Upload a BOM button marked in red" width="700">
+
+*The LCSC home page. Click **Upload a BOM** (the red square), next to the search box, and choose the CSV.*
+
+3. **Check the BOM Mapping page** that opens after the upload (the red squares below):
+   - **Row:** select the **first row of parts** (row 2, the `C55881` line), not the heading row above it.
+   - **Column 1** is **LCSC Part Number** and **Column 2** is **Quantity**. LCSC fills these in for you, so just check them. The other columns do not matter.
+   - Leave **Quantity Multiple** at **1**. The quantities already include the minimum order sizes.
+   - Click **Create BOM**.
+
+<img src="images/lcsc-bom-mapping.png" alt="The LCSC BOM Mapping page with the row, the two columns and the Create BOM button marked in red" width="700">
+
+*The BOM Mapping page: row 2 selected, Column 1 = LCSC Part Number, Column 2 = Quantity, then Create BOM.*
+
+4. **Expect to pay about S$65 (US$51)** for all four boards, before shipping. Many small parts are sold in packs, so you get spares.
+5. **Remove anything you already have.** Look through the cart and delete the lines for parts you already own (resistors, headers and capacitors are common ones), so you only pay for what you need. The price in the step above drops by what you remove.
+6. Check that every line is in stock before you pay. Some parts have run low before (the 6.2 kΩ resistor, the MCP2562).
 
 ## Step 3: order all the other parts
 
