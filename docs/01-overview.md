@@ -29,4 +29,4 @@ not counting the power supply and a computer (this is [still being verified](ref
 
 This is a work in progress. Expect gaps, and check the status of each guide before you buy parts.
 
-Next: [Parts and bill of materials](02-parts-and-bom.md).
+Next: [Order the parts](02-parts-and-bom.md).

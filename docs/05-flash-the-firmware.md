@@ -52,9 +52,8 @@ TMC2209Driver: initializing single-wire PDN_UART interface...
 
 The board is not ready, and the motor must not be used. Switch off and check, in order:
 
-1. The driver module's PDN link (**T1** on the BIGTREETECH) joins the middle pad to pin 4 or 5. See [Build the PCB, Step 5](04-build-the-pcb.md).
-2. The driver module is the right way round (EN marker) and has motor power (VM) connected. **The chip does not answer UART without VM.**
-3. No solder bridges on the headers.
+1. The driver module is the right way round (EN marker) and has motor power (VM) connected. **The chip does not answer UART without VM.** See [Build the PCB, Step 5](04-build-the-pcb.md).
+2. No solder bridges on the headers.
 
 ## What works today
 

@@ -6,7 +6,7 @@ planned but not written yet.
 | Step | Guide | Status |
 |---|---|---|
 | 1 | [Overview: what you are building](01-overview.md) | draft |
-| 2 | [Parts and bill of materials](02-parts-and-bom.md) | draft |
+| 2 | [Order the parts](02-parts-and-bom.md) | draft |
 | 3 | [Print the mechanics](03-print-the-mechanics.md) | coming soon |
 | 4 | [Build the PCB](04-build-the-pcb.md) | draft (the v1.3 board is not built yet; its electronics were bench-tested on an earlier revision: check against your board's silkscreen) |
 | 5 | [Flash the firmware](05-flash-the-firmware.md) | draft (flashing works; motion and homing are written but never run on a real motor) |
